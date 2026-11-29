@@ -1,6 +1,6 @@
 # Análise Fundamentalista: SUZB3
 
-**Fonte:** Yahoo Finance | **Gerado:** 28/11/2026
+**Fonte:** Yahoo Finance | **Gerado:** 29/11/2026
 
 ## 📊 Dados de Mercado
 
@@ -8,7 +8,7 @@
 |---------|-------|
 | Cotação Atual | R$ 51.98 |
 | Nº Total de Ações | 1,230,310,722 |
-| LPA (TTM) | R$ 6.82 |
+| LPA (TTM) | R$ 6.74 |
 | VPA | R$ 41.92 |
 | Dividend Yield | 2.16% |
 | Proventos 12m | R$ 1.12 |
@@ -18,7 +18,7 @@
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
 | Bazin (6%) | R$ 18.67 | -64.1% (VENDA) |
-| Graham | R$ 80.20 | +54.3% (COMPRA) |
+| Graham | R$ 79.73 | +53.4% (COMPRA) |
 
 ---
 

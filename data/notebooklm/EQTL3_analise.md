@@ -1,6 +1,6 @@
 # Análise Fundamentalista: EQTL3
 
-**Fonte:** Yahoo Finance | **Gerado:** 28/11/2026
+**Fonte:** Yahoo Finance | **Gerado:** 29/11/2026
 
 ## 📊 Dados de Mercado
 
@@ -8,7 +8,7 @@
 |---------|-------|
 | Cotação Atual | R$ 38.46 |
 | Nº Total de Ações | 1,256,298,711 |
-| LPA (TTM) | R$ 0.60 |
+| LPA (TTM) | R$ 0.61 |
 | VPA | R$ 21.46 |
 | Dividend Yield | 4.12% |
 | Proventos 12m | R$ 1.58 |
@@ -18,7 +18,7 @@
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
 | Bazin (6%) | R$ 26.33 | -31.5% (VENDA) |
-| Graham | R$ 17.02 | -55.7% (VENDA) |
+| Graham | R$ 17.16 | -55.4% (VENDA) |
 
 ---
 

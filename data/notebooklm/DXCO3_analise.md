@@ -1,6 +1,6 @@
 # Análise Fundamentalista: DXCO3
 
-**Fonte:** Yahoo Finance | **Gerado:** 28/11/2026
+**Fonte:** Yahoo Finance | **Gerado:** 29/11/2026
 
 ## 📊 Dados de Mercado
 
@@ -8,7 +8,7 @@
 |---------|-------|
 | Cotação Atual | R$ 5.42 |
 | Nº Total de Ações | 907,870,672 |
-| LPA (TTM) | R$ -0.22 |
+| LPA (TTM) | R$ -0.23 |
 | VPA | R$ 7.50 |
 
 
