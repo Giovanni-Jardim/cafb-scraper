@@ -1,6 +1,6 @@
 # Análise Fundamentalista: PSSA3
 
-**Fonte:** Yahoo Finance | **Gerado:** 29/11/2026
+**Fonte:** Yahoo Finance | **Gerado:** 30/11/2026
 
 ## 📊 Dados de Mercado
 
