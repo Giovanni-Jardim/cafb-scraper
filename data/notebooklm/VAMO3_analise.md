@@ -1,24 +1,24 @@
 # Análise Fundamentalista: VAMO3
 
-**Fonte:** Yahoo Finance | **Gerado:** 30/11/2026
+**Fonte:** Yahoo Finance | **Gerado:** 01/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 3.32 |
+| Cotação Atual | R$ 3.43 |
 | Nº Total de Ações | 1,221,740,534 |
 | LPA (TTM) | R$ 0.37 |
 | VPA | R$ 2.83 |
-| Dividend Yield | 4.22% |
+| Dividend Yield | 4.10% |
 | Proventos 12m | R$ 0.14 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 2.33 | -29.7% (VENDA) |
-| Graham | R$ 4.85 | +46.1% (COMPRA) |
+| Bazin (6%) | R$ 2.33 | -32.0% (VENDA) |
+| Graham | R$ 4.85 | +41.4% (COMPRA) |
 
 ---
 

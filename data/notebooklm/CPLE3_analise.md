@@ -1,6 +1,6 @@
 # Análise Fundamentalista: CPLE3
 
-**Fonte:** Yahoo Finance | **Gerado:** 30/11/2026
+**Fonte:** Yahoo Finance | **Gerado:** 01/12/2026
 
 ## 📊 Dados de Mercado
 
@@ -10,7 +10,7 @@
 | Nº Total de Ações | 2,969,610,592 |
 | LPA (TTM) | R$ 1.09 |
 | VPA | R$ 7.79 |
-| Dividend Yield | 6.55% |
+| Dividend Yield | 6.43% |
 | Proventos 12m | R$ 1.06 |
 
 ### Valuation
@@ -30,10 +30,10 @@
 |  2022 |                 0.9026 |               3 |
 |  2023 |                 0.304  |               1 |
 |  2024 |                 0.3859 |               3 |
-|  2026 |                 1.0626 |               2 |
+|  2026 |                 1.3559 |               3 |
 
-**Média Anual:** R$ 0.6624
-**Último Ano:** R$ 1.0626
+**Média Anual:** R$ 0.7210
+**Último Ano:** R$ 1.3559
 
 ---
 

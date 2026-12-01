@@ -1,24 +1,24 @@
 # Análise Fundamentalista: VALE3
 
-**Fonte:** Yahoo Finance | **Gerado:** 30/11/2026
+**Fonte:** Yahoo Finance | **Gerado:** 01/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 57.19 |
+| Cotação Atual | R$ 57.33 |
 | Nº Total de Ações | 4,255,763,713 |
 | LPA (TTM) | R$ 0.83 |
 | VPA | R$ 45.76 |
-| Dividend Yield | 7.64% |
+| Dividend Yield | 7.58% |
 | Proventos 12m | R$ 4.37 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 72.83 | +27.4% (COMPRA) |
-| Graham | R$ 29.23 | -48.9% (VENDA) |
+| Bazin (6%) | R$ 72.83 | +27.0% (COMPRA) |
+| Graham | R$ 29.23 | -49.0% (VENDA) |
 
 ---
 

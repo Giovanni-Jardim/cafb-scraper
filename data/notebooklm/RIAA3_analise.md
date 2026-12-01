@@ -1,24 +1,24 @@
 # Análise Fundamentalista: RIAA3
 
-**Fonte:** Yahoo Finance | **Gerado:** 30/11/2026
+**Fonte:** Yahoo Finance | **Gerado:** 01/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 6.61 |
+| Cotação Atual | R$ 6.46 |
 | Nº Total de Ações | 502,607,879 |
 | LPA (TTM) | R$ 3.08 |
 | VPA | R$ 10.83 |
-| Dividend Yield | 50.14% |
+| Dividend Yield | 49.84% |
 | Proventos 12m | R$ 3.31 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 55.17 | +734.6% (COMPRA) |
-| Graham | R$ 27.40 | +314.5% (COMPRA) |
+| Bazin (6%) | R$ 55.17 | +754.0% (COMPRA) |
+| Graham | R$ 27.40 | +324.2% (COMPRA) |
 
 ---
 
