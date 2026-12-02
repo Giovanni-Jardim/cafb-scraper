@@ -1,24 +1,24 @@
 # Análise Fundamentalista: BBSE3
 
-**Fonte:** Yahoo Finance | **Gerado:** 01/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 02/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 37.28 |
+| Cotação Atual | R$ 36.65 |
 | Nº Total de Ações | 1,941,248,544 |
 | LPA (TTM) | R$ 4.74 |
 | VPA | R$ 6.94 |
-| Dividend Yield | 12.03% |
+| Dividend Yield | 12.47% |
 | Proventos 12m | R$ 4.59 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 76.50 | +105.2% (COMPRA) |
-| Graham | R$ 27.21 | -27.0% (VENDA) |
+| Bazin (6%) | R$ 76.50 | +108.7% (COMPRA) |
+| Graham | R$ 27.21 | -25.8% (VENDA) |
 
 ---
 

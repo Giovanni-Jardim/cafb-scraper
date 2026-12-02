@@ -1,24 +1,24 @@
 # Análise Fundamentalista: BBDC4
 
-**Fonte:** Yahoo Finance | **Gerado:** 01/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 02/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 15.91 |
+| Cotação Atual | R$ 14.92 |
 | Nº Total de Ações | 5,574,075,304 |
-| LPA (TTM) | R$ 2.36 |
+| LPA (TTM) | R$ 2.27 |
 | VPA | R$ 18.45 |
-| Dividend Yield | 1.42% |
+| Dividend Yield | 1.48% |
 | Proventos 12m | R$ 0.23 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 3.83 | -75.9% (VENDA) |
-| Graham | R$ 31.30 | +96.7% (COMPRA) |
+| Bazin (6%) | R$ 3.83 | -74.3% (VENDA) |
+| Graham | R$ 30.70 | +105.8% (COMPRA) |
 
 ---
 
@@ -31,10 +31,10 @@
 |  2023 |                 1.694  |              15 |
 |  2024 |                 0.8189 |              14 |
 |  2025 |                 1.7271 |              17 |
-|  2026 |                 1.2078 |              14 |
+|  2026 |                 1.2268 |              15 |
 
-**Média Anual:** R$ 1.1313
-**Último Ano:** R$ 1.2078
+**Média Anual:** R$ 1.1345
+**Último Ano:** R$ 1.2268
 
 ---
 

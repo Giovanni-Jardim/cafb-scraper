@@ -1,24 +1,24 @@
 # Análise Fundamentalista: SAPR11
 
-**Fonte:** Yahoo Finance | **Gerado:** 01/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 02/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 35.80 |
+| Cotação Atual | R$ 35.30 |
 | Nº Total de Ações | 302,241,103 |
 | LPA (TTM) | R$ 0.81 |
 | VPA | R$ 41.05 |
-| Dividend Yield | 3.11% |
+| Dividend Yield | 3.12% |
 | Proventos 12m | R$ 1.10 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 18.33 | -48.8% (VENDA) |
-| Graham | R$ 27.33 | -23.6% (VENDA) |
+| Bazin (6%) | R$ 18.33 | -48.1% (VENDA) |
+| Graham | R$ 27.33 | -22.6% (VENDA) |
 
 ---
 

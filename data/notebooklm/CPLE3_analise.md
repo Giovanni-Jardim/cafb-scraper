@@ -1,6 +1,6 @@
 # Análise Fundamentalista: CPLE3
 
-**Fonte:** Yahoo Finance | **Gerado:** 01/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 02/12/2026
 
 ## 📊 Dados de Mercado
 
@@ -10,14 +10,14 @@
 | Nº Total de Ações | 2,969,610,592 |
 | LPA (TTM) | R$ 1.09 |
 | VPA | R$ 7.79 |
-| Dividend Yield | 6.43% |
-| Proventos 12m | R$ 1.06 |
+| Dividend Yield | 3.35% |
+| Proventos 12m | R$ 0.53 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 17.67 | +8.9% (AGUARDAR) |
+| Bazin (6%) | R$ 8.83 | -45.5% (VENDA) |
 | Graham | R$ 13.82 | -14.8% (AGUARDAR) |
 
 ---
