@@ -131,7 +131,7 @@
   "averageVolume": 66389558,
   "averageVolume10days": 72028300,
   "averageDailyVolume10Day": 72028300,
-  "bid": 14.91,
+  "bid": 14.88,
   "ask": 14.93,
   "bidSize": 0,
   "askSize": 0,
@@ -150,7 +150,7 @@
   "trailingAnnualDividendYield": 0.07594925,
   "currency": "BRL",
   "tradeable": false,
-  "enterpriseValue": 698410467328,
+  "enterpriseValue": 693125120000,
   "profitMargins": 0.27267,
   "floatShares": 7213453888,
   "sharesOutstanding": 5574075304,
@@ -169,7 +169,7 @@
   "pegRatio": 0.79,
   "lastSplitFactor": "11:10",
   "lastSplitDate": 1650326400,
-  "enterpriseToRevenue": 7.283,
+  "enterpriseToRevenue": 7.228,
   "52WeekChange": -0.18842107,
   "SandP52WeekChange": 0.08094931,
   "lastDividendValue": 0.018975,
@@ -237,14 +237,6 @@
   "cryptoTradeable": false,
   "hasPrePostMarketData": false,
   "firstTradeDateMilliseconds": 1199275200000,
-  "regularMarketTime": 1796245546,
-  "marketState": "POSTPOST",
-  "messageBoardId": "finmb_877263",
-  "exchangeTimezoneName": "America/Sao_Paulo",
-  "exchangeTimezoneShortName": "BRT",
-  "gmtOffSetMilliseconds": -10800000,
-  "market": "br_market",
-  "esgPopulated": false,
   "corporateActions": [
     {
       "header": "Dividend",
@@ -256,8 +248,16 @@
       }
     }
   ],
+  "regularMarketTime": 1796245546,
+  "messageBoardId": "finmb_877263",
+  "exchangeTimezoneName": "America/Sao_Paulo",
+  "exchangeTimezoneShortName": "BRT",
+  "gmtOffSetMilliseconds": -10800000,
+  "market": "br_market",
+  "esgPopulated": false,
   "shortName": "BRADESCO    PN      N1",
   "longName": "Banco Bradesco S.A.",
+  "marketState": "POSTPOST",
   "isCMEFuture": false,
   "trailingPegRatio": null
 }

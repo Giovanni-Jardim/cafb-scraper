@@ -1,6 +1,6 @@
 # Análise Fundamentalista: DXCO3
 
-**Fonte:** Yahoo Finance | **Gerado:** 02/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 03/12/2026
 
 ## 📊 Dados de Mercado
 
