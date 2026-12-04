@@ -1,24 +1,24 @@
 # Análise Fundamentalista: GOAU4
 
-**Fonte:** Yahoo Finance | **Gerado:** 03/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 04/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 11.23 |
+| Cotação Atual | R$ 11.25 |
 | Nº Total de Ações | 831,965,284 |
 | LPA (TTM) | R$ 0.73 |
 | VPA | R$ 14.86 |
-| Dividend Yield | 5.40% |
+| Dividend Yield | 5.70% |
 | Proventos 12m | R$ 0.64 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 10.67 | -5.0% (AGUARDAR) |
-| Graham | R$ 15.63 | +39.1% (COMPRA) |
+| Bazin (6%) | R$ 10.67 | -5.2% (AGUARDAR) |
+| Graham | R$ 15.63 | +38.9% (COMPRA) |
 
 ---
 

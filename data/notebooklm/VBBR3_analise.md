@@ -1,24 +1,24 @@
 # Análise Fundamentalista: VBBR3
 
-**Fonte:** Yahoo Finance | **Gerado:** 03/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 04/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 32.20 |
+| Cotação Atual | R$ 31.21 |
 | Nº Total de Ações | 1,196,573,885 |
-| LPA (TTM) | R$ 5.75 |
+| LPA (TTM) | R$ 6.01 |
 | VPA | R$ 21.21 |
-| Dividend Yield | 6.02% |
+| Dividend Yield | 6.14% |
 | Proventos 12m | R$ 1.98 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 33.00 | +2.5% (AGUARDAR) |
-| Graham | R$ 52.38 | +62.7% (COMPRA) |
+| Bazin (6%) | R$ 33.00 | +5.7% (AGUARDAR) |
+| Graham | R$ 53.55 | +71.6% (COMPRA) |
 
 ---
 

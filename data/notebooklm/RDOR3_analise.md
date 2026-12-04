@@ -1,16 +1,16 @@
 # Análise Fundamentalista: RDOR3
 
-**Fonte:** Yahoo Finance | **Gerado:** 03/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 04/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 38.82 |
+| Cotação Atual | R$ 38.75 |
 | Nº Total de Ações | 2,167,204,749 |
 | LPA (TTM) | R$ 2.12 |
 | VPA | R$ 9.82 |
-| Dividend Yield | 1.86% |
+| Dividend Yield | 1.90% |
 | Proventos 12m | R$ 0.74 |
 
 ### Valuation
@@ -18,7 +18,7 @@
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
 | Bazin (6%) | R$ 12.33 | -68.2% (VENDA) |
-| Graham | R$ 21.65 | -44.2% (VENDA) |
+| Graham | R$ 21.65 | -44.1% (VENDA) |
 
 ---
 

@@ -1,24 +1,24 @@
 # Análise Fundamentalista: TAEE11
 
-**Fonte:** Yahoo Finance | **Gerado:** 03/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 04/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 40.33 |
+| Cotação Atual | R$ 39.68 |
 | Nº Total de Ações | 344,498,907 |
 | LPA (TTM) | R$ 1.09 |
 | VPA | R$ 23.88 |
-| Dividend Yield | 7.76% |
+| Dividend Yield | 7.75% |
 | Proventos 12m | R$ 3.12 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 52.00 | +28.9% (COMPRA) |
-| Graham | R$ 24.20 | -40.0% (VENDA) |
+| Bazin (6%) | R$ 52.00 | +31.0% (COMPRA) |
+| Graham | R$ 24.20 | -39.0% (VENDA) |
 
 ---
 

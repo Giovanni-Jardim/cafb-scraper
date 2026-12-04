@@ -1,24 +1,24 @@
 # Análise Fundamentalista: ITUB4
 
-**Fonte:** Yahoo Finance | **Gerado:** 03/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 04/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 41.34 |
+| Cotação Atual | R$ 40.65 |
 | Nº Total de Ações | 5,404,282,925 |
-| LPA (TTM) | R$ 4.09 |
+| LPA (TTM) | R$ 4.23 |
 | VPA | R$ 20.80 |
-| Dividend Yield | 52.00% |
+| Dividend Yield | 53.00% |
 | Proventos 12m | R$ 0.22 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 3.67 | -91.1% (VENDA) |
-| Graham | R$ 43.75 | +5.8% (AGUARDAR) |
+| Bazin (6%) | R$ 3.67 | -91.0% (VENDA) |
+| Graham | R$ 44.49 | +9.5% (AGUARDAR) |
 
 ---
 

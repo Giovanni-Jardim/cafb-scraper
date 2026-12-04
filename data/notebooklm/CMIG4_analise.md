@@ -1,24 +1,24 @@
 # Análise Fundamentalista: CMIG4
 
-**Fonte:** Yahoo Finance | **Gerado:** 03/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 04/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 11.23 |
+| Cotação Atual | R$ 11.14 |
 | Nº Total de Ações | 1,904,080,104 |
 | LPA (TTM) | R$ 1.62 |
 | VPA | R$ 10.74 |
-| Dividend Yield | 10.09% |
+| Dividend Yield | 10.15% |
 | Proventos 12m | R$ 1.14 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 19.00 | +69.2% (COMPRA) |
-| Graham | R$ 19.78 | +76.2% (COMPRA) |
+| Bazin (6%) | R$ 19.00 | +70.6% (COMPRA) |
+| Graham | R$ 19.78 | +77.6% (COMPRA) |
 
 ---
 

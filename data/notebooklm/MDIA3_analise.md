@@ -1,14 +1,14 @@
 # Análise Fundamentalista: MDIA3
 
-**Fonte:** Yahoo Finance | **Gerado:** 03/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 04/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 15.69 |
+| Cotação Atual | R$ 15.39 |
 | Nº Total de Ações | 335,583,494 |
-| LPA (TTM) | R$ 1.69 |
+| LPA (TTM) | R$ 1.75 |
 | VPA | R$ 25.68 |
 | Dividend Yield | 2.29% |
 | Proventos 12m | R$ 0.36 |
@@ -17,8 +17,8 @@
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 6.00 | -61.8% (VENDA) |
-| Graham | R$ 31.25 | +99.2% (COMPRA) |
+| Bazin (6%) | R$ 6.00 | -61.0% (VENDA) |
+| Graham | R$ 31.80 | +106.6% (COMPRA) |
 
 ---
 

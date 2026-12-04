@@ -1,12 +1,12 @@
 # Análise Fundamentalista: ENEV3
 
-**Fonte:** Yahoo Finance | **Gerado:** 03/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 04/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 29.08 |
+| Cotação Atual | R$ 28.81 |
 | Nº Total de Ações | 1,920,366,806 |
 | LPA (TTM) | R$ 0.99 |
 | VPA | R$ 10.78 |
@@ -17,7 +17,7 @@
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Graham | R$ 15.50 | -46.7% (VENDA) |
+| Graham | R$ 15.50 | -46.2% (VENDA) |
 
 ---
 
