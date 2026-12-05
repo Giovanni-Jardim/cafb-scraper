@@ -1,6 +1,6 @@
 # Análise Fundamentalista: RIAA3
 
-**Fonte:** Yahoo Finance | **Gerado:** 04/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 05/12/2026
 
 ## 📊 Dados de Mercado
 
@@ -10,7 +10,7 @@
 | Nº Total de Ações | 502,607,879 |
 | LPA (TTM) | R$ 3.08 |
 | VPA | R$ 10.83 |
-| Dividend Yield | 54.16% |
+| Dividend Yield | 58.25% |
 | Proventos 12m | R$ 3.31 |
 
 ### Valuation

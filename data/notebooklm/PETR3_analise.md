@@ -1,24 +1,24 @@
 # Análise Fundamentalista: PETR3
 
-**Fonte:** Yahoo Finance | **Gerado:** 04/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 05/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 46.58 |
+| Cotação Atual | R$ 47.09 |
 | Nº Total de Ações | 7,442,231,382 |
-| LPA (TTM) | R$ 11.22 |
+| LPA (TTM) | R$ 11.01 |
 | VPA | R$ 39.16 |
-| Dividend Yield | 7.77% |
+| Dividend Yield | 7.78% |
 | Proventos 12m | R$ 3.66 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 61.00 | +31.0% (COMPRA) |
-| Graham | R$ 99.43 | +113.5% (COMPRA) |
+| Bazin (6%) | R$ 61.00 | +29.5% (COMPRA) |
+| Graham | R$ 98.49 | +109.2% (COMPRA) |
 
 ---
 

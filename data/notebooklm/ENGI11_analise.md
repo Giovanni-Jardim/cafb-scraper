@@ -1,24 +1,24 @@
 # Análise Fundamentalista: ENGI11
 
-**Fonte:** Yahoo Finance | **Gerado:** 04/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 05/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 53.30 |
+| Cotação Atual | R$ 51.89 |
 | Nº Total de Ações | 457,130,457 |
 | LPA (TTM) | R$ 1.38 |
 | VPA | R$ 52.25 |
-| Dividend Yield | 92.00% |
+| Dividend Yield | 96.00% |
 | Proventos 12m | R$ 0.50 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 8.33 | -84.4% (VENDA) |
-| Graham | R$ 40.28 | -24.4% (VENDA) |
+| Bazin (6%) | R$ 8.33 | -83.9% (VENDA) |
+| Graham | R$ 40.28 | -22.4% (VENDA) |
 
 ---
 

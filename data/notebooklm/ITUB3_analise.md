@@ -1,14 +1,14 @@
 # Análise Fundamentalista: ITUB3
 
-**Fonte:** Yahoo Finance | **Gerado:** 04/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 05/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 45.05 |
+| Cotação Atual | R$ 45.23 |
 | Nº Total de Ações | 5,617,742,977 |
-| LPA (TTM) | R$ 4.23 |
+| LPA (TTM) | R$ 4.21 |
 | VPA | R$ 20.80 |
 | Dividend Yield | 48.00% |
 | Proventos 12m | R$ 0.22 |
@@ -18,7 +18,7 @@
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
 | Bazin (6%) | R$ 3.67 | -91.9% (VENDA) |
-| Graham | R$ 44.49 | -1.2% (AGUARDAR) |
+| Graham | R$ 44.39 | -1.9% (AGUARDAR) |
 
 ---
 

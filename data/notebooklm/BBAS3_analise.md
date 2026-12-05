@@ -1,24 +1,24 @@
 # Análise Fundamentalista: BBAS3
 
-**Fonte:** Yahoo Finance | **Gerado:** 04/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 05/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 15.63 |
+| Cotação Atual | R$ 15.33 |
 | Nº Total de Ações | 5,708,922,664 |
-| LPA (TTM) | R$ 1.93 |
+| LPA (TTM) | R$ 1.94 |
 | VPA | R$ 31.91 |
-| Dividend Yield | 85.00% |
+| Dividend Yield | 90.00% |
 | Proventos 12m | R$ 0.14 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 2.33 | -85.1% (VENDA) |
-| Graham | R$ 37.22 | +138.1% (COMPRA) |
+| Bazin (6%) | R$ 2.33 | -84.8% (VENDA) |
+| Graham | R$ 37.32 | +143.4% (COMPRA) |
 
 ---
 

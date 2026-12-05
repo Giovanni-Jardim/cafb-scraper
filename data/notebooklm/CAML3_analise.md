@@ -1,24 +1,24 @@
 # Análise Fundamentalista: CAML3
 
-**Fonte:** Yahoo Finance | **Gerado:** 04/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 05/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 5.15 |
+| Cotação Atual | R$ 5.16 |
 | Nº Total de Ações | 341,071,232 |
 | LPA (TTM) | R$ 0.19 |
 | VPA | R$ 8.95 |
-| Dividend Yield | 15.19% |
+| Dividend Yield | 14.77% |
 | Proventos 12m | R$ 0.76 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 12.67 | +146.0% (COMPRA) |
-| Graham | R$ 6.18 | +20.1% (COMPRA) |
+| Bazin (6%) | R$ 12.67 | +145.5% (COMPRA) |
+| Graham | R$ 6.18 | +19.9% (COMPRA) |
 
 ---
 

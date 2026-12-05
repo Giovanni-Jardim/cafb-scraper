@@ -1,12 +1,12 @@
 # Análise Fundamentalista: AGRO3
 
-**Fonte:** Yahoo Finance | **Gerado:** 04/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 05/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 16.56 |
+| Cotação Atual | R$ 16.51 |
 | Nº Total de Ações | 99,615,457 |
 | LPA (TTM) | R$ 0.56 |
 | VPA | R$ 20.34 |
@@ -17,8 +17,8 @@
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 5.00 | -69.8% (VENDA) |
-| Graham | R$ 16.01 | -3.3% (AGUARDAR) |
+| Bazin (6%) | R$ 5.00 | -69.7% (VENDA) |
+| Graham | R$ 16.01 | -3.0% (AGUARDAR) |
 
 ---
 
