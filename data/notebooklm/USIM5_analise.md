@@ -1,6 +1,6 @@
 # Análise Fundamentalista: USIM5
 
-**Fonte:** Yahoo Finance | **Gerado:** 06/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 07/12/2026
 
 ## 📊 Dados de Mercado
 

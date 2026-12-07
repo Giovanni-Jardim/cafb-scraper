@@ -1,6 +1,6 @@
 # Análise Fundamentalista: TOTS3
 
-**Fonte:** Yahoo Finance | **Gerado:** 06/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 07/12/2026
 
 ## 📊 Dados de Mercado
 
@@ -8,7 +8,7 @@
 |---------|-------|
 | Cotação Atual | R$ 33.50 |
 | Nº Total de Ações | 562,778,457 |
-| LPA (TTM) | R$ 1.44 |
+| LPA (TTM) | R$ 1.45 |
 | VPA | R$ 9.44 |
 | Dividend Yield | 1.79% |
 | Proventos 12m | R$ 0.60 |
@@ -18,7 +18,7 @@
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
 | Bazin (6%) | R$ 10.00 | -70.1% (VENDA) |
-| Graham | R$ 17.49 | -47.8% (VENDA) |
+| Graham | R$ 17.55 | -47.6% (VENDA) |
 
 ---
 

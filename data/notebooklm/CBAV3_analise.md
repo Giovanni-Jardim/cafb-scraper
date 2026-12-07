@@ -1,6 +1,6 @@
 # Análise Fundamentalista: CBAV3
 
-**Fonte:** Yahoo Finance | **Gerado:** 06/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 07/12/2026
 
 ## 📊 Dados de Mercado
 
@@ -8,7 +8,7 @@
 |---------|-------|
 | Cotação Atual | R$ 11.38 |
 | Nº Total de Ações | 651,072,697 |
-| LPA (TTM) | R$ 1.65 |
+| LPA (TTM) | R$ 1.64 |
 | VPA | R$ 8.72 |
 | Dividend Yield | 39.00% |
 | Proventos 12m | R$ 0.04 |
@@ -18,7 +18,7 @@
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
 | Bazin (6%) | R$ 0.67 | -94.1% (VENDA) |
-| Graham | R$ 17.99 | +58.1% (COMPRA) |
+| Graham | R$ 17.93 | +57.6% (COMPRA) |
 
 ---
 
