@@ -1,24 +1,24 @@
 # Análise Fundamentalista: BRAP4
 
-**Fonte:** Yahoo Finance | **Gerado:** 07/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 08/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 16.21 |
+| Cotação Atual | R$ 16.18 |
 | Nº Total de Ações | 255,106,712 |
 | LPA (TTM) | R$ 1.40 |
 | VPA | R$ 20.95 |
-| Dividend Yield | 19.74% |
+| Dividend Yield | 19.78% |
 | Proventos 12m | R$ 3.20 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 53.33 | +229.0% (COMPRA) |
-| Graham | R$ 25.69 | +58.5% (COMPRA) |
+| Bazin (6%) | R$ 53.33 | +229.6% (COMPRA) |
+| Graham | R$ 25.69 | +58.8% (COMPRA) |
 
 ---
 
@@ -44,10 +44,10 @@
 
 | Trimestre | ROE | Margem Líq | DL/EBITDA | FCO/Receita |
 |-----------|-----|------------|-----------|-------------|
-| 2T2026 | 3.1% | 96.0% | N/A | -0.6% |
-| 1T2026 | 7.1% | 98.1% | N/A | 96.2% |
-| 4T2025 | -8.8% | 94.8% | N/A | -1.0% |
-| 3T2025 | 4.9% | 80.0% | N/A | 42.5% |
+| 2T2026 | 3.1% | N/A | N/A | N/A |
+| 1T2026 | 7.1% | N/A | N/A | N/A |
+| 4T2025 | -8.8% | N/A | N/A | N/A |
+| 3T2025 | 4.9% | N/A | N/A | N/A |
 
 ## Série Histórica Completa
 
@@ -63,10 +63,9 @@
 
 ### DRE - BILHOES
 
-| Conta           |      2T2026 |      1T2026 |       4T2025 |      3T2025 |      2T2025 |
-|:----------------|------------:|------------:|-------------:|------------:|------------:|
-| Receita Líquida | 2.62892e+08 | 5.64143e+08 | -7.06013e+08 | 5.59833e+08 | 4.64875e+08 |
-| Lucro Líquido   | 2.52313e+08 | 5.53506e+08 | -6.69353e+08 | 4.47973e+08 | 4.50039e+08 |
+| Conta         |      2T2026 |      1T2026 |       4T2025 |      3T2025 |      2T2025 |
+|:--------------|------------:|------------:|-------------:|------------:|------------:|
+| Lucro Líquido | 2.52313e+08 | 5.53506e+08 | -6.69353e+08 | 4.47973e+08 | 4.50039e+08 |
 
 ### DFC - BILHOES
 

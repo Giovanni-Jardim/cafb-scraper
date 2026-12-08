@@ -1,24 +1,24 @@
 # Análise Fundamentalista: BRSR6
 
-**Fonte:** Yahoo Finance | **Gerado:** 07/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 08/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 12.33 |
+| Cotação Atual | R$ 12.07 |
 | Nº Total de Ações | 202,536,545 |
 | LPA (TTM) | R$ 3.48 |
-| VPA | R$ 28.42 |
-| Dividend Yield | 7.14% |
+| VPA | R$ 28.96 |
+| Dividend Yield | 7.29% |
 | Proventos 12m | R$ 0.88 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 14.67 | +19.0% (COMPRA) |
-| Graham | R$ 47.17 | +282.6% (COMPRA) |
+| Bazin (6%) | R$ 14.67 | +21.5% (COMPRA) |
+| Graham | R$ 47.62 | +294.5% (COMPRA) |
 
 ---
 
@@ -44,10 +44,10 @@
 
 | Trimestre | ROE | Margem Líq | DL/EBITDA | FCO/Receita |
 |-----------|-----|------------|-----------|-------------|
-| 3T2026 | 1.2% | 6.3% | N/A | 4.3% |
-| 2T2026 | 2.4% | 12.6% | N/A | 313.5% |
-| 1T2026 | 2.4% | 11.2% | N/A | 180.3% |
-| 4T2025 | 6.3% | 36.6% | N/A | 165.7% |
+| 3T2026 | 1.2% | N/A | N/A | N/A |
+| 2T2026 | 2.4% | N/A | N/A | N/A |
+| 1T2026 | 2.4% | N/A | N/A | N/A |
+| 4T2025 | 6.3% | N/A | N/A | N/A |
 
 ## Série Histórica Completa
 
@@ -63,10 +63,9 @@
 
 ### DRE - BILHOES
 
-| Conta           |      3T2026 |      2T2026 |      1T2026 |      4T2025 |      3T2025 |
-|:----------------|------------:|------------:|------------:|------------:|------------:|
-| Receita Líquida | 2.33346e+09 | 2.2797e+09  | 2.41823e+09 | 1.96064e+09 | 2.27357e+09 |
-| Lucro Líquido   | 1.46253e+08 | 2.88104e+08 | 2.69665e+08 | 7.18435e+08 | 3.65601e+08 |
+| Conta         |      3T2026 |      2T2026 |      1T2026 |      4T2025 |      3T2025 |
+|:--------------|------------:|------------:|------------:|------------:|------------:|
+| Lucro Líquido | 1.46253e+08 | 2.88104e+08 | 2.69665e+08 | 7.18435e+08 | 3.65601e+08 |
 
 ### DFC - BILHOES
 

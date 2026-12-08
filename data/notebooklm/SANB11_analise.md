@@ -1,24 +1,24 @@
 # Análise Fundamentalista: SANB11
 
-**Fonte:** Yahoo Finance | **Gerado:** 07/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 08/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 27.30 |
+| Cotação Atual | R$ 27.49 |
 | Nº Total de Ações | 3,735,435,525 |
 | LPA (TTM) | R$ 2.05 |
 | VPA | R$ 34.27 |
-| Dividend Yield | 5.88% |
+| Dividend Yield | 5.83% |
 | Proventos 12m | R$ 1.60 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 26.67 | -2.3% (AGUARDAR) |
-| Graham | R$ 39.72 | +45.5% (COMPRA) |
+| Bazin (6%) | R$ 26.67 | -3.0% (AGUARDAR) |
+| Graham | R$ 39.72 | +44.5% (COMPRA) |
 
 ---
 
@@ -44,10 +44,10 @@
 
 | Trimestre | ROE | Margem Líq | DL/EBITDA | FCO/Receita |
 |-----------|-----|------------|-----------|-------------|
-| 3T2026 | 2.2% | 26.1% | N/A | 168.7% |
-| 2T2026 | 2.3% | 24.8% | N/A | 152.1% |
-| 1T2026 | 2.5% | 26.7% | N/A | 329.0% |
-| 4T2025 | 3.1% | 28.6% | N/A | -145.4% |
+| 3T2026 | 2.2% | N/A | N/A | N/A |
+| 2T2026 | 2.3% | N/A | N/A | N/A |
+| 1T2026 | 2.5% | N/A | N/A | N/A |
+| 4T2025 | 3.1% | N/A | N/A | N/A |
 
 ## Série Histórica Completa
 
@@ -63,10 +63,9 @@
 
 ### DRE - BILHOES
 
-| Conta           |      3T2026 |      2T2026 |      1T2026 |      4T2025 |   3T2025 |      2T2025 |   1T2025 |
-|:----------------|------------:|------------:|------------:|------------:|---------:|------------:|---------:|
-| Receita Líquida | 1.06841e+10 | 1.16573e+10 | 1.20359e+10 | 1.36455e+10 |      nan | 8.85762e+09 |      nan |
-| Lucro Líquido   | 2.7843e+09  | 2.89375e+09 | 3.21799e+09 | 3.90096e+09 |      nan | 1.92807e+09 |      nan |
+| Conta         |     3T2026 |      2T2026 |      1T2026 |      4T2025 |   3T2025 |      2T2025 |   1T2025 |
+|:--------------|-----------:|------------:|------------:|------------:|---------:|------------:|---------:|
+| Lucro Líquido | 2.7843e+09 | 2.89375e+09 | 3.21799e+09 | 3.90096e+09 |      nan | 1.92807e+09 |      nan |
 
 ### DFC - BILHOES
 
