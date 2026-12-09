@@ -1,14 +1,14 @@
 # Análise Fundamentalista: ALOS3
 
-**Fonte:** Yahoo Finance | **Gerado:** 08/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 09/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 27.81 |
+| Cotação Atual | R$ 27.52 |
 | Nº Total de Ações | 500,139,358 |
-| LPA (TTM) | R$ 2.22 |
+| LPA (TTM) | R$ 2.20 |
 | VPA | R$ 25.43 |
 | Dividend Yield | 12.60% |
 | Proventos 12m | R$ 3.50 |
@@ -17,8 +17,8 @@
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 58.33 | +109.8% (COMPRA) |
-| Graham | R$ 35.64 | +28.1% (COMPRA) |
+| Bazin (6%) | R$ 58.33 | +112.0% (COMPRA) |
+| Graham | R$ 35.48 | +28.9% (COMPRA) |
 
 ---
 

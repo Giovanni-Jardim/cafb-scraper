@@ -1,14 +1,14 @@
 # Análise Fundamentalista: BBDC3
 
-**Fonte:** Yahoo Finance | **Gerado:** 08/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 09/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 12.84 |
+| Cotação Atual | R$ 12.80 |
 | Nº Total de Ações | 5,591,302,577 |
-| LPA (TTM) | R$ 2.36 |
+| LPA (TTM) | R$ 2.35 |
 | VPA | R$ 18.45 |
 | Dividend Yield | 1.61% |
 | Proventos 12m | R$ 0.21 |
@@ -18,7 +18,7 @@
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
 | Bazin (6%) | R$ 3.50 | -72.7% (VENDA) |
-| Graham | R$ 31.30 | +143.8% (COMPRA) |
+| Graham | R$ 31.24 | +144.0% (COMPRA) |
 
 ---
 

@@ -1,14 +1,14 @@
 # Análise Fundamentalista: RECV3
 
-**Fonte:** Yahoo Finance | **Gerado:** 08/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 09/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 9.91 |
+| Cotação Atual | R$ 9.94 |
 | Nº Total de Ações | 293,482,126 |
-| LPA (TTM) | R$ 2.09 |
+| LPA (TTM) | R$ 2.10 |
 | VPA | R$ 15.07 |
 | Dividend Yield | 6.88% |
 | Proventos 12m | R$ 0.68 |
@@ -17,8 +17,8 @@
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 11.33 | +14.4% (COMPRA) |
-| Graham | R$ 26.62 | +168.7% (COMPRA) |
+| Bazin (6%) | R$ 11.33 | +14.0% (COMPRA) |
+| Graham | R$ 26.69 | +168.5% (COMPRA) |
 
 ---
 
