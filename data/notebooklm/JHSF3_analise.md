@@ -1,24 +1,24 @@
 # Análise Fundamentalista: JHSF3
 
-**Fonte:** Yahoo Finance | **Gerado:** 09/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 10/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 9.82 |
+| Cotação Atual | R$ 9.51 |
 | Nº Total de Ações | 657,580,356 |
 | LPA (TTM) | R$ 3.24 |
 | VPA | R$ 10.11 |
-| Dividend Yield | 8.37% |
+| Dividend Yield | 8.45% |
 | Proventos 12m | R$ 0.83 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 13.83 | +40.9% (COMPRA) |
-| Graham | R$ 27.15 | +176.5% (COMPRA) |
+| Bazin (6%) | R$ 13.83 | +45.5% (COMPRA) |
+| Graham | R$ 27.15 | +185.5% (COMPRA) |
 
 ---
 
