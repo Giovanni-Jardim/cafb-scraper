@@ -1,23 +1,23 @@
 # Análise Fundamentalista: MOTV3
 
-**Fonte:** Yahoo Finance | **Gerado:** 10/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 11/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 15.77 |
+| Cotação Atual | R$ 16.07 |
 | Nº Total de Ações | 2,009,492,918 |
-| LPA (TTM) | R$ -0.69 |
+| LPA (TTM) | R$ -0.68 |
 | VPA | R$ 9.37 |
-| Dividend Yield | 4.86% |
+| Dividend Yield | 4.93% |
 | Proventos 12m | R$ 0.79 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 13.17 | -16.5% (VENDA) |
+| Bazin (6%) | R$ 13.17 | -18.1% (VENDA) |
 
 ---
 
