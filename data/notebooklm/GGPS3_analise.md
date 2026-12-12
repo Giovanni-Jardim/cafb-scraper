@@ -1,24 +1,24 @@
 # Análise Fundamentalista: GGPS3
 
-**Fonte:** Yahoo Finance | **Gerado:** 11/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 12/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 10.45 |
+| Cotação Atual | R$ 10.31 |
 | Nº Total de Ações | 752,350,487 |
 | LPA (TTM) | R$ 1.32 |
 | VPA | R$ 6.17 |
-| Dividend Yield | 3.18% |
+| Dividend Yield | 3.15% |
 | Proventos 12m | R$ 0.32 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 5.33 | -49.0% (VENDA) |
-| Graham | R$ 13.54 | +29.5% (COMPRA) |
+| Bazin (6%) | R$ 5.33 | -48.3% (VENDA) |
+| Graham | R$ 13.54 | +31.3% (COMPRA) |
 
 ---
 

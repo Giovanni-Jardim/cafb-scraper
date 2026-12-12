@@ -1,24 +1,24 @@
 # Análise Fundamentalista: BRSR6
 
-**Fonte:** Yahoo Finance | **Gerado:** 11/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 12/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 11.89 |
+| Cotação Atual | R$ 11.94 |
 | Nº Total de Ações | 202,536,545 |
-| LPA (TTM) | R$ 3.48 |
+| LPA (TTM) | R$ 3.43 |
 | VPA | R$ 28.42 |
-| Dividend Yield | 6.20% |
+| Dividend Yield | 6.12% |
 | Proventos 12m | R$ 0.73 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 12.17 | +2.3% (AGUARDAR) |
-| Graham | R$ 47.17 | +296.7% (COMPRA) |
+| Bazin (6%) | R$ 12.17 | +1.9% (AGUARDAR) |
+| Graham | R$ 46.83 | +292.2% (COMPRA) |
 
 ---
 

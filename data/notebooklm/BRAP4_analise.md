@@ -1,24 +1,24 @@
 # Análise Fundamentalista: BRAP4
 
-**Fonte:** Yahoo Finance | **Gerado:** 11/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 12/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 15.89 |
+| Cotação Atual | R$ 15.75 |
 | Nº Total de Ações | 255,106,712 |
 | LPA (TTM) | R$ 1.40 |
 | VPA | R$ 20.95 |
-| Dividend Yield | 20.24% |
+| Dividend Yield | 20.32% |
 | Proventos 12m | R$ 3.20 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 53.33 | +235.6% (COMPRA) |
-| Graham | R$ 25.69 | +61.7% (COMPRA) |
+| Bazin (6%) | R$ 53.33 | +238.6% (COMPRA) |
+| Graham | R$ 25.69 | +63.1% (COMPRA) |
 
 ---
 

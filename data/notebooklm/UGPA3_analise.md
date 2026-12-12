@@ -1,24 +1,24 @@
 # Análise Fundamentalista: UGPA3
 
-**Fonte:** Yahoo Finance | **Gerado:** 11/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 12/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 31.13 |
+| Cotação Atual | R$ 30.91 |
 | Nº Total de Ações | 1,064,562,759 |
 | LPA (TTM) | R$ 5.04 |
 | VPA | R$ 18.16 |
-| Dividend Yield | 6.45% |
+| Dividend Yield | 6.47% |
 | Proventos 12m | R$ 2.00 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 33.33 | +7.1% (AGUARDAR) |
-| Graham | R$ 45.38 | +45.8% (COMPRA) |
+| Bazin (6%) | R$ 33.33 | +7.8% (AGUARDAR) |
+| Graham | R$ 45.38 | +46.8% (COMPRA) |
 
 ---
 

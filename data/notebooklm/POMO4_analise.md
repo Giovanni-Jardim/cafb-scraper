@@ -1,6 +1,6 @@
 # Análise Fundamentalista: POMO4
 
-**Fonte:** Yahoo Finance | **Gerado:** 11/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 12/12/2026
 
 ## 📊 Dados de Mercado
 
@@ -10,7 +10,7 @@
 | Nº Total de Ações | 782,198,053 |
 | LPA (TTM) | R$ 0.86 |
 | VPA | R$ 3.44 |
-| Dividend Yield | 30.10% |
+| Dividend Yield | 29.71% |
 | Proventos 12m | R$ 0.92 |
 
 ### Valuation

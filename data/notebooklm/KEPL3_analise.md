@@ -1,24 +1,24 @@
 # Análise Fundamentalista: KEPL3
 
-**Fonte:** Yahoo Finance | **Gerado:** 11/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 12/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 8.19 |
+| Cotação Atual | R$ 8.22 |
 | Nº Total de Ações | 173,400,129 |
 | LPA (TTM) | R$ 0.58 |
 | VPA | R$ 4.68 |
-| Dividend Yield | 3.54% |
+| Dividend Yield | 3.51% |
 | Proventos 12m | R$ 0.29 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 4.83 | -41.0% (VENDA) |
-| Graham | R$ 7.82 | -4.5% (AGUARDAR) |
+| Bazin (6%) | R$ 4.83 | -41.2% (VENDA) |
+| Graham | R$ 7.82 | -4.9% (AGUARDAR) |
 
 ---
 
