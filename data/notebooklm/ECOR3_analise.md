@@ -1,12 +1,12 @@
 # Análise Fundamentalista: ECOR3
 
-**Fonte:** Yahoo Finance | **Gerado:** 13/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 14/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 6.58 |
+| Cotação Atual | R$ 6.59 |
 | Nº Total de Ações | 695,621,226 |
 | LPA (TTM) | R$ 0.79 |
 | VPA | R$ 6.50 |
@@ -17,8 +17,8 @@
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 5.00 | -24.0% (VENDA) |
-| Graham | R$ 10.75 | +63.3% (COMPRA) |
+| Bazin (6%) | R$ 5.00 | -24.1% (VENDA) |
+| Graham | R$ 10.75 | +63.1% (COMPRA) |
 
 ---
 
