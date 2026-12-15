@@ -1,24 +1,24 @@
 # Análise Fundamentalista: KLBN11
 
-**Fonte:** Yahoo Finance | **Gerado:** 14/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 15/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 14.04 |
+| Cotação Atual | R$ 13.65 |
 | Nº Total de Ações | 1,214,936,096 |
 | LPA (TTM) | R$ 0.66 |
 | VPA | R$ 8.08 |
-| Dividend Yield | 8.15% |
+| Dividend Yield | 8.39% |
 | Proventos 12m | R$ 1.16 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 19.33 | +37.7% (COMPRA) |
-| Graham | R$ 10.96 | -21.9% (VENDA) |
+| Bazin (6%) | R$ 19.33 | +41.6% (COMPRA) |
+| Graham | R$ 10.96 | -19.7% (VENDA) |
 
 ---
 

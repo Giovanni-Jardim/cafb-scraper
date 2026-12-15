@@ -1,24 +1,24 @@
 # Análise Fundamentalista: SANB11
 
-**Fonte:** Yahoo Finance | **Gerado:** 14/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 15/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 26.69 |
+| Cotação Atual | R$ 26.28 |
 | Nº Total de Ações | 3,735,435,525 |
 | LPA (TTM) | R$ 2.05 |
 | VPA | R$ 34.27 |
-| Dividend Yield | 6.02% |
+| Dividend Yield | 6.05% |
 | Proventos 12m | R$ 1.60 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 26.67 | -0.1% (AGUARDAR) |
-| Graham | R$ 39.72 | +48.8% (COMPRA) |
+| Bazin (6%) | R$ 26.67 | +1.5% (AGUARDAR) |
+| Graham | R$ 39.72 | +51.1% (COMPRA) |
 
 ---
 
