@@ -1,24 +1,24 @@
 # Análise Fundamentalista: BPAC11
 
-**Fonte:** Yahoo Finance | **Gerado:** 15/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 16/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 53.70 |
+| Cotação Atual | R$ 53.17 |
 | Nº Total de Ações | 3,342,095,256 |
 | LPA (TTM) | R$ 0.61 |
 | VPA | R$ 16.74 |
-| Dividend Yield | 1.73% |
+| Dividend Yield | 1.74% |
 | Proventos 12m | R$ 0.93 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 15.50 | -71.1% (VENDA) |
-| Graham | R$ 15.21 | -71.7% (VENDA) |
+| Bazin (6%) | R$ 15.50 | -70.8% (VENDA) |
+| Graham | R$ 15.21 | -71.4% (VENDA) |
 
 ---
 

@@ -1,24 +1,24 @@
 # Análise Fundamentalista: GGBR4
 
-**Fonte:** Yahoo Finance | **Gerado:** 15/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 16/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 23.81 |
+| Cotação Atual | R$ 23.58 |
 | Nº Total de Ações | 1,245,011,731 |
 | LPA (TTM) | R$ 1.39 |
 | VPA | R$ 27.86 |
-| Dividend Yield | 5.76% |
+| Dividend Yield | 5.77% |
 | Proventos 12m | R$ 1.36 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 22.67 | -4.8% (AGUARDAR) |
-| Graham | R$ 29.52 | +24.0% (COMPRA) |
+| Bazin (6%) | R$ 22.67 | -3.9% (AGUARDAR) |
+| Graham | R$ 29.52 | +25.2% (COMPRA) |
 
 ---
 

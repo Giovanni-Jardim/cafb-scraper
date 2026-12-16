@@ -1,12 +1,12 @@
 # Análise Fundamentalista: VIVA3
 
-**Fonte:** Yahoo Finance | **Gerado:** 15/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 16/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 14.79 |
+| Cotação Atual | R$ 14.69 |
 | Nº Total de Ações | 234,785,052 |
 | LPA (TTM) | R$ 2.20 |
 | VPA | R$ 14.00 |
@@ -17,8 +17,8 @@
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 11.67 | -21.1% (VENDA) |
-| Graham | R$ 26.33 | +78.0% (COMPRA) |
+| Bazin (6%) | R$ 11.67 | -20.6% (VENDA) |
+| Graham | R$ 26.33 | +79.2% (COMPRA) |
 
 ---
 

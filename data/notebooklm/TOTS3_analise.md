@@ -1,12 +1,12 @@
 # Análise Fundamentalista: TOTS3
 
-**Fonte:** Yahoo Finance | **Gerado:** 15/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 16/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 31.54 |
+| Cotação Atual | R$ 31.56 |
 | Nº Total de Ações | 562,778,457 |
 | LPA (TTM) | R$ 1.44 |
 | VPA | R$ 9.44 |

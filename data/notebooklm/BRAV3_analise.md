@@ -1,23 +1,23 @@
 # Análise Fundamentalista: BRAV3
 
-**Fonte:** Yahoo Finance | **Gerado:** 15/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 16/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 10.17 |
+| Cotação Atual | R$ 10.11 |
 | Nº Total de Ações | 464,543,102 |
 | LPA (TTM) | R$ -0.48 |
 | VPA | R$ 26.12 |
-| Dividend Yield | 1.20% |
+| Dividend Yield | 1.22% |
 | Proventos 12m | R$ 0.12 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 2.00 | -80.3% (VENDA) |
+| Bazin (6%) | R$ 2.00 | -80.2% (VENDA) |
 
 ---
 
