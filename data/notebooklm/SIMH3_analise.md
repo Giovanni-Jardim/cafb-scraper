@@ -1,24 +1,24 @@
 # Análise Fundamentalista: SIMH3
 
-**Fonte:** Yahoo Finance | **Gerado:** 16/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 17/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 5.42 |
+| Cotação Atual | R$ 5.35 |
 | Nº Total de Ações | 539,275,305 |
 | LPA (TTM) | R$ 0.22 |
 | VPA | R$ 10.12 |
-| Dividend Yield | 3.16% |
+| Dividend Yield | 3.20% |
 | Proventos 12m | R$ 0.17 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 2.83 | -47.7% (VENDA) |
-| Graham | R$ 7.08 | +30.6% (COMPRA) |
+| Bazin (6%) | R$ 2.83 | -47.0% (VENDA) |
+| Graham | R$ 7.08 | +32.3% (COMPRA) |
 
 ---
 

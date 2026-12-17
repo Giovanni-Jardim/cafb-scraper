@@ -1,14 +1,14 @@
 # Análise Fundamentalista: CSAN3
 
-**Fonte:** Yahoo Finance | **Gerado:** 16/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 17/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 3.12 |
+| Cotação Atual | R$ 3.23 |
 | Nº Total de Ações | 3,945,436,186 |
-| LPA (TTM) | R$ -2.20 |
+| LPA (TTM) | R$ -2.22 |
 | VPA | R$ 1.31 |
 
 

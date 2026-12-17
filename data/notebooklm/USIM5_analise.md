@@ -1,12 +1,12 @@
 # Análise Fundamentalista: USIM5
 
-**Fonte:** Yahoo Finance | **Gerado:** 16/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 17/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 4.40 |
+| Cotação Atual | R$ 4.69 |
 | Nº Total de Ações | 528,142,371 |
 | LPA (TTM) | R$ 1.13 |
 | VPA | R$ 17.10 |
@@ -17,7 +17,7 @@
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Graham | R$ 20.85 | +373.9% (COMPRA) |
+| Graham | R$ 20.85 | +344.6% (COMPRA) |
 
 ---
 
