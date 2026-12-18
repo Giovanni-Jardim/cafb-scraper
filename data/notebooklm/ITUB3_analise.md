@@ -1,24 +1,24 @@
 # Análise Fundamentalista: ITUB3
 
-**Fonte:** Yahoo Finance | **Gerado:** 17/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 18/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 42.08 |
+| Cotação Atual | R$ 42.46 |
 | Nº Total de Ações | 5,617,742,977 |
-| LPA (TTM) | R$ 4.17 |
+| LPA (TTM) | R$ 4.19 |
 | VPA | R$ 20.80 |
-| Dividend Yield | 52.00% |
+| Dividend Yield | 51.00% |
 | Proventos 12m | R$ 0.22 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 3.67 | -91.3% (VENDA) |
-| Graham | R$ 44.18 | +5.0% (AGUARDAR) |
+| Bazin (6%) | R$ 3.67 | -91.4% (VENDA) |
+| Graham | R$ 44.28 | +4.3% (AGUARDAR) |
 
 ---
 
@@ -44,10 +44,10 @@
 
 | Trimestre | ROE | Margem Líq | DL/EBITDA | FCO/Receita |
 |-----------|-----|------------|-----------|-------------|
-| 3T2026 | 5.3% | N/A | N/A | N/A |
-| 2T2026 | 5.5% | N/A | N/A | N/A |
-| 1T2026 | 5.5% | N/A | N/A | N/A |
-| 4T2025 | 5.8% | N/A | N/A | N/A |
+| 3T2026 | 5.3% | 25.3% | N/A | -17.9% |
+| 2T2026 | 5.5% | 25.8% | N/A | 153.1% |
+| 1T2026 | 5.5% | 26.6% | N/A | 127.2% |
+| 4T2025 | 5.8% | 29.8% | N/A | -108.6% |
 
 ## Série Histórica Completa
 
@@ -64,9 +64,10 @@
 
 ### DRE - BILHOES
 
-| Conta         |     3T2026 |     2T2026 |     1T2026 |     4T2025 |     3T2025 |   2T2025 |
-|:--------------|-----------:|-----------:|-----------:|-----------:|-----------:|---------:|
-| Lucro Líquido | 1.2227e+10 | 1.1979e+10 | 1.1636e+10 | 1.1907e+10 | 1.1306e+10 |      nan |
+| Conta           |     3T2026 |     2T2026 |     1T2026 |     4T2025 |     3T2025 |   2T2025 |
+|:----------------|-----------:|-----------:|-----------:|-----------:|-----------:|---------:|
+| Receita Líquida | 4.8357e+10 | 4.6453e+10 | 4.37e+10   | 4e+10      | 4.3402e+10 |      nan |
+| Lucro Líquido   | 1.2227e+10 | 1.1979e+10 | 1.1636e+10 | 1.1907e+10 | 1.1306e+10 |      nan |
 
 ### DFC - BILHOES
 

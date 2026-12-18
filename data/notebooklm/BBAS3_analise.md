@@ -1,24 +1,24 @@
 # Análise Fundamentalista: BBAS3
 
-**Fonte:** Yahoo Finance | **Gerado:** 17/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 18/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 15.31 |
+| Cotação Atual | R$ 15.17 |
 | Nº Total de Ações | 5,708,922,664 |
 | LPA (TTM) | R$ 1.93 |
 | VPA | R$ 31.91 |
-| Dividend Yield | 90.00% |
+| Dividend Yield | 91.00% |
 | Proventos 12m | R$ 0.14 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 2.33 | -84.8% (VENDA) |
-| Graham | R$ 37.22 | +143.1% (COMPRA) |
+| Bazin (6%) | R$ 2.33 | -84.6% (VENDA) |
+| Graham | R$ 37.22 | +145.4% (COMPRA) |
 
 ---
 
@@ -44,10 +44,10 @@
 
 | Trimestre | ROE | Margem Líq | DL/EBITDA | FCO/Receita |
 |-----------|-----|------------|-----------|-------------|
-| 2T2026 | 1.3% | N/A | N/A | N/A |
+| 2T2026 | N/A | N/A | N/A | N/A |
 | 1T2026 | 1.3% | N/A | N/A | N/A |
-| 4T2025 | 2.8% | N/A | N/A | N/A |
-| 3T2025 | 1.2% | N/A | N/A | N/A |
+| 4T2025 | 1.3% | N/A | N/A | N/A |
+| 3T2025 | 2.9% | N/A | N/A | N/A |
 
 ## Série Histórica Completa
 
@@ -64,9 +64,9 @@
 
 ### DRE - BILHOES
 
-| Conta         |      2T2026 |      1T2026 |      4T2025 |     3T2025 |      2T2025 |
-|:--------------|------------:|------------:|------------:|-----------:|------------:|
-| Lucro Líquido | 2.39764e+09 | 2.39716e+09 | 5.23994e+09 | 2.2373e+09 | 2.78208e+09 |
+| Conta         |   3T2026 |      2T2026 |      1T2026 |      4T2025 |     3T2025 |      2T2025 |
+|:--------------|---------:|------------:|------------:|------------:|-----------:|------------:|
+| Lucro Líquido |      nan | 2.39764e+09 | 2.39716e+09 | 5.23994e+09 | 2.2373e+09 | 2.78208e+09 |
 
 ### DFC - BILHOES
 

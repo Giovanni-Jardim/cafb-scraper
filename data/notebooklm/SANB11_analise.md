@@ -1,6 +1,6 @@
 # Análise Fundamentalista: SANB11
 
-**Fonte:** Yahoo Finance | **Gerado:** 17/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 18/12/2026
 
 ## 📊 Dados de Mercado
 

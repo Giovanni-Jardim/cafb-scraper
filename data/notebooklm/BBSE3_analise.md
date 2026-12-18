@@ -1,24 +1,24 @@
 # Análise Fundamentalista: BBSE3
 
-**Fonte:** Yahoo Finance | **Gerado:** 17/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 18/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 35.28 |
+| Cotação Atual | R$ 35.54 |
 | Nº Total de Ações | 1,941,248,544 |
 | LPA (TTM) | R$ 4.74 |
 | VPA | R$ 6.94 |
-| Dividend Yield | 13.01% |
+| Dividend Yield | 12.92% |
 | Proventos 12m | R$ 4.59 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 76.50 | +116.8% (COMPRA) |
-| Graham | R$ 27.21 | -22.9% (VENDA) |
+| Bazin (6%) | R$ 76.50 | +115.3% (COMPRA) |
+| Graham | R$ 27.21 | -23.4% (VENDA) |
 
 ---
 
@@ -62,10 +62,10 @@
 
 ### DRE - BILHOES
 
-| Conta         |      3T2026 |      2T2026 |      1T2026 |      4T2025 |      2T2025 |   1T2025 |
-|:--------------|------------:|------------:|------------:|------------:|------------:|---------:|
-| EBIT          | 2.83963e+09 | 2.88347e+09 | 2.60637e+09 | 2.79163e+09 | 2.8933e+09  |      nan |
-| Lucro Líquido | 2.33332e+09 | 2.41273e+09 | 2.13944e+09 | 2.3028e+09  | 2.41591e+09 |      nan |
+| Conta         |      3T2026 |      2T2026 |      1T2026 |      4T2025 |   3T2025 |      2T2025 |   1T2025 |
+|:--------------|------------:|------------:|------------:|------------:|---------:|------------:|---------:|
+| EBIT          | 2.83963e+09 | 2.88347e+09 | 2.60637e+09 | 2.79163e+09 |      nan | 2.8933e+09  |      nan |
+| Lucro Líquido | 2.33332e+09 | 2.41273e+09 | 2.13944e+09 | 2.3028e+09  |      nan | 2.41591e+09 |      nan |
 
 ### DFC - BILHOES
 
