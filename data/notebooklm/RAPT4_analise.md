@@ -1,12 +1,12 @@
 # Análise Fundamentalista: RAPT4
 
-**Fonte:** Yahoo Finance | **Gerado:** 18/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 19/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 3.69 |
+| Cotação Atual | R$ 3.61 |
 | Nº Total de Ações | 222,845,833 |
 | LPA (TTM) | R$ -0.71 |
 | VPA | R$ 8.71 |

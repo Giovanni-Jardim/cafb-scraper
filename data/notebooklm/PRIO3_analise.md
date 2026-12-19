@@ -1,12 +1,12 @@
 # Análise Fundamentalista: PRIO3
 
-**Fonte:** Yahoo Finance | **Gerado:** 18/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 19/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 56.15 |
+| Cotação Atual | R$ 55.35 |
 | Nº Total de Ações | 791,606,701 |
 | LPA (TTM) | R$ 7.63 |
 | VPA | R$ 38.95 |
@@ -17,7 +17,7 @@
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Graham | R$ 81.77 | +45.6% (COMPRA) |
+| Graham | R$ 81.77 | +47.7% (COMPRA) |
 
 ---
 

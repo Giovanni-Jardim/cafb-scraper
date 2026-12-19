@@ -1,12 +1,12 @@
 # Análise Fundamentalista: ABEV3
 
-**Fonte:** Yahoo Finance | **Gerado:** 18/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 19/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 15.33 |
+| Cotação Atual | R$ 14.88 |
 | Nº Total de Ações | 15,414,025,113 |
 | LPA (TTM) | R$ 1.01 |
 | VPA | R$ 5.90 |
@@ -17,8 +17,8 @@
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 12.17 | -20.6% (VENDA) |
-| Graham | R$ 11.58 | -24.5% (VENDA) |
+| Bazin (6%) | R$ 12.17 | -18.2% (VENDA) |
+| Graham | R$ 11.58 | -22.2% (VENDA) |
 
 ---
 
@@ -31,10 +31,10 @@
 |  2023 |                 0.7302 |               1 |
 |  2024 |                 0.6676 |               1 |
 |  2025 |                 0.9858 |               3 |
-|  2026 |                 0.1162 |               2 |
+|  2026 |                 0.5313 |               3 |
 
-**Média Anual:** R$ 0.6571
-**Último Ano:** R$ 0.1162
+**Média Anual:** R$ 0.7262
+**Último Ano:** R$ 0.5313
 
 ---
 

@@ -1,12 +1,12 @@
 # Análise Fundamentalista: ABCB4
 
-**Fonte:** Yahoo Finance | **Gerado:** 18/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 19/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 23.11 |
+| Cotação Atual | R$ 22.93 |
 | Nº Total de Ações | 131,475,439 |
 | LPA (TTM) | R$ 4.21 |
 | VPA | R$ 29.12 |
@@ -17,8 +17,8 @@
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 39.00 | +68.8% (COMPRA) |
-| Graham | R$ 52.52 | +127.2% (COMPRA) |
+| Bazin (6%) | R$ 39.00 | +70.1% (COMPRA) |
+| Graham | R$ 52.52 | +129.0% (COMPRA) |
 
 ---
 

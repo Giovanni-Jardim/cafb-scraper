@@ -1,12 +1,12 @@
 # Análise Fundamentalista: SBSP3
 
-**Fonte:** Yahoo Finance | **Gerado:** 18/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 19/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 27.80 |
+| Cotação Atual | R$ 27.67 |
 | Nº Total de Ações | 3,526,467,355 |
 | LPA (TTM) | R$ 2.15 |
 | VPA | R$ 13.32 |
@@ -17,8 +17,8 @@
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 15.33 | -44.8% (VENDA) |
-| Graham | R$ 25.38 | -8.7% (AGUARDAR) |
+| Bazin (6%) | R$ 15.33 | -44.6% (VENDA) |
+| Graham | R$ 25.38 | -8.3% (AGUARDAR) |
 
 ---
 

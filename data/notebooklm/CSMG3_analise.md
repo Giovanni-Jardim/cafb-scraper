@@ -1,24 +1,24 @@
 # Análise Fundamentalista: CSMG3
 
-**Fonte:** Yahoo Finance | **Gerado:** 18/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 19/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 62.11 |
+| Cotação Atual | R$ 59.05 |
 | Nº Total de Ações | 379,181,429 |
 | LPA (TTM) | R$ 3.34 |
 | VPA | R$ 23.98 |
-| Dividend Yield | 1.65% |
-| Proventos 12m | R$ 1.02 |
+| Dividend Yield | 1.10% |
+| Proventos 12m | R$ 0.68 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 17.00 | -72.6% (VENDA) |
-| Graham | R$ 42.45 | -31.7% (VENDA) |
+| Bazin (6%) | R$ 11.33 | -80.8% (VENDA) |
+| Graham | R$ 42.45 | -28.1% (VENDA) |
 
 ---
 
