@@ -1,6 +1,6 @@
 # Análise Fundamentalista: BPAC11
 
-**Fonte:** Yahoo Finance | **Gerado:** 19/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 20/12/2026
 
 ## 📊 Dados de Mercado
 
