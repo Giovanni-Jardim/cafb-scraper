@@ -1,6 +1,6 @@
 # Análise Fundamentalista: RAPT4
 
-**Fonte:** Yahoo Finance | **Gerado:** 20/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 21/12/2026
 
 ## 📊 Dados de Mercado
 
