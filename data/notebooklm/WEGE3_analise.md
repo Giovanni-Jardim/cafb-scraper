@@ -1,12 +1,12 @@
 # Análise Fundamentalista: WEGE3
 
-**Fonte:** Yahoo Finance | **Gerado:** 21/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 22/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 47.31 |
+| Cotação Atual | R$ 47.64 |
 | Nº Total de Ações | 4,195,829,691 |
 | LPA (TTM) | R$ 1.49 |
 | VPA | R$ 4.76 |
@@ -17,8 +17,8 @@
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 25.83 | -45.4% (VENDA) |
-| Graham | R$ 12.63 | -73.3% (VENDA) |
+| Bazin (6%) | R$ 25.83 | -45.8% (VENDA) |
+| Graham | R$ 12.63 | -73.5% (VENDA) |
 
 ---
 
@@ -31,10 +31,10 @@
 |  2023 |                 0.6148 |               6 |
 |  2024 |                 0.7558 |               6 |
 |  2025 |                 2.4506 |               7 |
-|  2026 |                 0.3118 |               3 |
+|  2026 |                 0.3993 |               4 |
 
-**Média Anual:** R$ 0.8453
-**Último Ano:** R$ 0.3118
+**Média Anual:** R$ 0.8599
+**Último Ano:** R$ 0.3993
 
 ---
 

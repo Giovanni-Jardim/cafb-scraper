@@ -1,12 +1,12 @@
 # Análise Fundamentalista: SMTO3
 
-**Fonte:** Yahoo Finance | **Gerado:** 21/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 22/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 16.07 |
+| Cotação Atual | R$ 16.67 |
 | Nº Total de Ações | 322,773,291 |
 | LPA (TTM) | R$ 2.06 |
 | VPA | R$ 22.81 |
@@ -17,8 +17,8 @@
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 3.67 | -77.2% (VENDA) |
-| Graham | R$ 32.52 | +102.3% (COMPRA) |
+| Bazin (6%) | R$ 3.67 | -78.0% (VENDA) |
+| Graham | R$ 32.52 | +95.1% (COMPRA) |
 
 ---
 

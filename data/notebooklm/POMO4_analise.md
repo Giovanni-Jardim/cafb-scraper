@@ -1,14 +1,14 @@
 # Análise Fundamentalista: POMO4
 
-**Fonte:** Yahoo Finance | **Gerado:** 21/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 22/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 3.04 |
+| Cotação Atual | R$ 3.09 |
 | Nº Total de Ações | 782,198,053 |
-| LPA (TTM) | R$ 0.86 |
+| LPA (TTM) | R$ 0.84 |
 | VPA | R$ 3.44 |
 | Dividend Yield | 30.40% |
 | Proventos 12m | R$ 0.92 |
@@ -17,8 +17,8 @@
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 15.33 | +404.4% (COMPRA) |
-| Graham | R$ 8.16 | +168.4% (COMPRA) |
+| Bazin (6%) | R$ 15.33 | +396.2% (COMPRA) |
+| Graham | R$ 8.06 | +160.9% (COMPRA) |
 
 ---
 

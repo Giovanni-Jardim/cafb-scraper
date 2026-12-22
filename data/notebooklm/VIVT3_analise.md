@@ -1,12 +1,12 @@
 # Análise Fundamentalista: VIVT3
 
-**Fonte:** Yahoo Finance | **Gerado:** 21/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 22/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 35.30 |
+| Cotação Atual | R$ 35.88 |
 | Nº Total de Ações | 3,195,606,352 |
 | LPA (TTM) | R$ 2.23 |
 | VPA | R$ 20.89 |
@@ -17,8 +17,8 @@
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 42.83 | +21.3% (COMPRA) |
-| Graham | R$ 32.38 | -8.3% (AGUARDAR) |
+| Bazin (6%) | R$ 42.83 | +19.4% (COMPRA) |
+| Graham | R$ 32.38 | -9.8% (AGUARDAR) |
 
 ---
 

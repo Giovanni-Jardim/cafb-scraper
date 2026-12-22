@@ -1,12 +1,12 @@
 # Análise Fundamentalista: PETR4
 
-**Fonte:** Yahoo Finance | **Gerado:** 21/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 22/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 40.69 |
+| Cotação Atual | R$ 41.57 |
 | Nº Total de Ações | 5,446,501,379 |
 | LPA (TTM) | R$ 11.01 |
 | VPA | R$ 39.16 |
@@ -17,8 +17,8 @@
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 61.00 | +49.9% (COMPRA) |
-| Graham | R$ 98.49 | +142.1% (COMPRA) |
+| Bazin (6%) | R$ 61.00 | +46.7% (COMPRA) |
+| Graham | R$ 98.49 | +136.9% (COMPRA) |
 
 ---
 

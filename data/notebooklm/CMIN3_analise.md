@@ -1,15 +1,15 @@
 # Análise Fundamentalista: CMIN3
 
-**Fonte:** Yahoo Finance | **Gerado:** 21/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 22/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 4.90 |
+| Cotação Atual | R$ 4.99 |
 | Nº Total de Ações | 5,367,528,538 |
 | LPA (TTM) | R$ 0.23 |
-| VPA | R$ 1.23 |
+| VPA | R$ 1.24 |
 | Dividend Yield | 4.38% |
 | Proventos 12m | R$ 0.22 |
 
@@ -17,8 +17,8 @@
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 3.67 | -25.2% (VENDA) |
-| Graham | R$ 2.52 | -48.5% (VENDA) |
+| Bazin (6%) | R$ 3.67 | -26.5% (VENDA) |
+| Graham | R$ 2.53 | -49.3% (VENDA) |
 
 ---
 

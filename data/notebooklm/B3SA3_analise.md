@@ -1,12 +1,12 @@
 # Análise Fundamentalista: B3SA3
 
-**Fonte:** Yahoo Finance | **Gerado:** 21/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 22/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 15.23 |
+| Cotação Atual | R$ 15.40 |
 | Nº Total de Ações | 4,973,779,255 |
 | LPA (TTM) | R$ 1.08 |
 | VPA | R$ 3.79 |
@@ -17,8 +17,8 @@
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 12.50 | -17.9% (VENDA) |
-| Graham | R$ 9.60 | -37.0% (VENDA) |
+| Bazin (6%) | R$ 12.50 | -18.8% (VENDA) |
+| Graham | R$ 9.60 | -37.7% (VENDA) |
 
 ---
 
