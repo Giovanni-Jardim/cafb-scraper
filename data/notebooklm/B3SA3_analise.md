@@ -1,24 +1,24 @@
 # Análise Fundamentalista: B3SA3
 
-**Fonte:** Yahoo Finance | **Gerado:** 22/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 23/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 15.40 |
+| Cotação Atual | R$ 15.31 |
 | Nº Total de Ações | 4,973,779,255 |
-| LPA (TTM) | R$ 1.08 |
+| LPA (TTM) | R$ 1.09 |
 | VPA | R$ 3.79 |
-| Dividend Yield | 4.99% |
-| Proventos 12m | R$ 0.75 |
+| Dividend Yield | 2.23% |
+| Proventos 12m | R$ 0.34 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 12.50 | -18.8% (VENDA) |
-| Graham | R$ 9.60 | -37.7% (VENDA) |
+| Bazin (6%) | R$ 5.67 | -63.0% (VENDA) |
+| Graham | R$ 9.65 | -37.0% (VENDA) |
 
 ---
 

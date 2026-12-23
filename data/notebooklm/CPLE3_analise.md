@@ -1,24 +1,24 @@
 # Análise Fundamentalista: CPLE3
 
-**Fonte:** Yahoo Finance | **Gerado:** 22/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 23/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 15.19 |
+| Cotação Atual | R$ 15.06 |
 | Nº Total de Ações | 2,969,610,592 |
-| LPA (TTM) | R$ 1.17 |
+| LPA (TTM) | R$ 1.18 |
 | VPA | R$ 8.36 |
-| Dividend Yield | 3.55% |
+| Dividend Yield | 3.50% |
 | Proventos 12m | R$ 0.53 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 8.83 | -41.8% (VENDA) |
-| Graham | R$ 14.84 | -2.3% (AGUARDAR) |
+| Bazin (6%) | R$ 8.83 | -41.3% (VENDA) |
+| Graham | R$ 14.90 | -1.1% (AGUARDAR) |
 
 ---
 
