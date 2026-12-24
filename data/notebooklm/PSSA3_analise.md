@@ -1,24 +1,24 @@
 # Análise Fundamentalista: PSSA3
 
-**Fonte:** Yahoo Finance | **Gerado:** 23/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 24/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 40.07 |
+| Cotação Atual | R$ 40.32 |
 | Nº Total de Ações | 640,402,160 |
-| LPA (TTM) | R$ 43938.30 |
+| LPA (TTM) | R$ 43665.86 |
 | VPA | R$ 26.09 |
-| Dividend Yield | 6.09% |
+| Dividend Yield | 6.08% |
 | Proventos 12m | R$ 2.45 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 40.83 | +1.9% (AGUARDAR) |
-| Graham | R$ 5079.06 | +12575.5% (COMPRA) |
+| Bazin (6%) | R$ 40.83 | +1.3% (AGUARDAR) |
+| Graham | R$ 5063.29 | +12457.8% (COMPRA) |
 
 ---
 

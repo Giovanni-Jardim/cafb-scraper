@@ -1,24 +1,24 @@
 # Análise Fundamentalista: SLCE3
 
-**Fonte:** Yahoo Finance | **Gerado:** 23/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 24/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 16.93 |
+| Cotação Atual | R$ 17.10 |
 | Nº Total de Ações | 496,034,781 |
-| LPA (TTM) | R$ 0.78 |
+| LPA (TTM) | R$ 0.77 |
 | VPA | R$ 11.24 |
-| Dividend Yield | 4.68% |
+| Dividend Yield | 4.71% |
 | Proventos 12m | R$ 0.81 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 13.50 | -20.3% (VENDA) |
-| Graham | R$ 14.04 | -17.0% (VENDA) |
+| Bazin (6%) | R$ 13.50 | -21.1% (VENDA) |
+| Graham | R$ 13.95 | -18.4% (VENDA) |
 
 ---
 

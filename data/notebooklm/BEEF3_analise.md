@@ -1,23 +1,23 @@
 # Análise Fundamentalista: BEEF3
 
-**Fonte:** Yahoo Finance | **Gerado:** 23/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 24/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 3.75 |
+| Cotação Atual | R$ 3.81 |
 | Nº Total de Ações | 914,670,252 |
-| LPA (TTM) | R$ -0.40 |
+| LPA (TTM) | R$ -0.39 |
 | VPA | R$ 0.73 |
-| Dividend Yield | 3.23% |
+| Dividend Yield | 3.27% |
 | Proventos 12m | R$ 0.12 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 2.00 | -46.7% (VENDA) |
+| Bazin (6%) | R$ 2.00 | -47.5% (VENDA) |
 
 ---
 
