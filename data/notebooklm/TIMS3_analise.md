@@ -1,6 +1,6 @@
 # Análise Fundamentalista: TIMS3
 
-**Fonte:** Yahoo Finance | **Gerado:** 24/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 25/12/2026
 
 ## 📊 Dados de Mercado
 
@@ -8,7 +8,7 @@
 |---------|-------|
 | Cotação Atual | R$ 21.83 |
 | Nº Total de Ações | 2,376,799,012 |
-| LPA (TTM) | R$ 1.70 |
+| LPA (TTM) | R$ 1.71 |
 | VPA | R$ 10.62 |
 | Dividend Yield | 3.35% |
 | Proventos 12m | R$ 0.73 |
@@ -18,7 +18,7 @@
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
 | Bazin (6%) | R$ 12.17 | -44.3% (VENDA) |
-| Graham | R$ 20.16 | -7.7% (AGUARDAR) |
+| Graham | R$ 20.21 | -7.4% (AGUARDAR) |
 
 ---
 
