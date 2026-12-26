@@ -1,6 +1,6 @@
 # Análise Fundamentalista: VIVA3
 
-**Fonte:** Yahoo Finance | **Gerado:** 25/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 26/12/2026
 
 ## 📊 Dados de Mercado
 
@@ -10,7 +10,7 @@
 | Nº Total de Ações | 234,785,052 |
 | LPA (TTM) | R$ 2.18 |
 | VPA | R$ 14.00 |
-| Dividend Yield | 4.90% |
+
 | Proventos 12m | R$ 0.70 |
 
 ### Valuation

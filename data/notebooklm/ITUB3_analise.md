@@ -1,6 +1,6 @@
 # Análise Fundamentalista: ITUB3
 
-**Fonte:** Yahoo Finance | **Gerado:** 25/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 26/12/2026
 
 ## 📊 Dados de Mercado
 
