@@ -1,16 +1,16 @@
 # Análise Fundamentalista: ITSA4
 
-**Fonte:** Yahoo Finance | **Gerado:** 28/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 29/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 12.82 |
+| Cotação Atual | R$ 12.86 |
 | Nº Total de Ações | 7,353,715,964 |
 | LPA (TTM) | R$ 1.69 |
 | VPA | R$ 8.74 |
-| Dividend Yield | 76.00% |
+| Dividend Yield | 75.00% |
 | Proventos 12m | R$ 0.10 |
 
 ### Valuation
@@ -18,7 +18,7 @@
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
 | Bazin (6%) | R$ 1.67 | -87.0% (VENDA) |
-| Graham | R$ 18.23 | +42.2% (COMPRA) |
+| Graham | R$ 18.23 | +41.8% (COMPRA) |
 
 ---
 
