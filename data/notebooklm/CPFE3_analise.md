@@ -1,24 +1,24 @@
 # Análise Fundamentalista: CPFE3
 
-**Fonte:** Yahoo Finance | **Gerado:** 29/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 30/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 42.06 |
+| Cotação Atual | R$ 42.48 |
 | Nº Total de Ações | 1,152,254,440 |
 | LPA (TTM) | R$ 5.12 |
 | VPA | R$ 20.75 |
-| Dividend Yield | 8.87% |
+| Dividend Yield | 8.78% |
 | Proventos 12m | R$ 3.73 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 62.17 | +47.8% (COMPRA) |
-| Graham | R$ 48.89 | +16.2% (COMPRA) |
+| Bazin (6%) | R$ 62.17 | +46.3% (COMPRA) |
+| Graham | R$ 48.89 | +15.1% (COMPRA) |
 
 ---
 

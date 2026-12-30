@@ -1,24 +1,24 @@
 # Análise Fundamentalista: PRIO3
 
-**Fonte:** Yahoo Finance | **Gerado:** 29/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 30/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 58.63 |
+| Cotação Atual | R$ 59.95 |
 | Nº Total de Ações | 791,606,701 |
 | LPA (TTM) | R$ 7.63 |
 | VPA | R$ 38.95 |
-| Dividend Yield | 2.48% |
+| Dividend Yield | 2.43% |
 | Proventos 12m | R$ 1.46 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 24.33 | -58.5% (VENDA) |
-| Graham | R$ 81.77 | +39.5% (COMPRA) |
+| Bazin (6%) | R$ 24.33 | -59.4% (VENDA) |
+| Graham | R$ 81.77 | +36.4% (COMPRA) |
 
 ---
 
