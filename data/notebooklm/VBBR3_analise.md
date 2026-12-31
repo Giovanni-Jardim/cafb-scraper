@@ -1,24 +1,24 @@
 # Análise Fundamentalista: VBBR3
 
-**Fonte:** Yahoo Finance | **Gerado:** 30/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 31/12/2026
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
-| Cotação Atual | R$ 33.68 |
+| Cotação Atual | R$ 33.55 |
 | Nº Total de Ações | 1,196,573,885 |
-| LPA (TTM) | R$ 5.78 |
+| LPA (TTM) | R$ 6.03 |
 | VPA | R$ 21.21 |
-| Dividend Yield | 5.87% |
+| Dividend Yield | 5.89% |
 | Proventos 12m | R$ 1.98 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 33.00 | -2.0% (AGUARDAR) |
-| Graham | R$ 52.52 | +55.9% (COMPRA) |
+| Bazin (6%) | R$ 33.00 | -1.6% (AGUARDAR) |
+| Graham | R$ 53.64 | +59.9% (COMPRA) |
 
 ---
 
@@ -53,16 +53,16 @@
 
 ### BP - BILHOES
 
-| Conta                |     3T2026 |     2T2026 |     1T2026 |     4T2025 |   3T2025 |     2T2025 |   1T2025 |
-|:---------------------|-----------:|-----------:|-----------:|-----------:|---------:|-----------:|---------:|
-| Ativo Total          | 6.4235e+10 | 6.5837e+10 | 6.4225e+10 | 6.0963e+10 |      nan | 5.9651e+10 |      nan |
-| Ativo Circulante     | 2.26e+08   | 2.42e+08   | 1.85e+08   | 2.14e+08   |      nan | 1.82e+08   |      nan |
-| Caixa e Equivalentes | 5.231e+09  | 5.784e+09  | 5.107e+09  | 3.647e+09  |      nan | 4.351e+09  |      nan |
-| Passivo Total        | 3.8782e+10 | 4.2192e+10 | 4.2384e+10 | 4.0222e+10 |      nan | 3.8638e+10 |      nan |
-| Passivo Circulante   | 1.3356e+10 | 1.4025e+10 | 1.46e+10   | 1.1771e+10 |      nan | 1.1506e+10 |      nan |
-| Dívida Bruta         | 1.9955e+10 | 2.1926e+10 | 2.3997e+10 | 2.3216e+10 |      nan | 2.5419e+10 |      nan |
-| Dívida Líquida       | 1.3701e+10 | 1.5183e+10 | 1.801e+10  | 1.8718e+10 |      nan | 2.0359e+10 |      nan |
-| Patrimônio Líquido   | 2.5379e+10 | 2.3532e+10 | 2.1729e+10 | 2.0607e+10 |      nan | 2.0849e+10 |      nan |
+| Conta                |     3T2026 |     2T2026 |     1T2026 |     4T2025 |   3T2025 |     2T2025 |
+|:---------------------|-----------:|-----------:|-----------:|-----------:|---------:|-----------:|
+| Ativo Total          | 6.4235e+10 | 6.5837e+10 | 6.4225e+10 | 6.0963e+10 |      nan | 5.9651e+10 |
+| Ativo Circulante     | 2.26e+08   | 2.42e+08   | 1.85e+08   | 2.14e+08   |      nan | 1.82e+08   |
+| Caixa e Equivalentes | 5.231e+09  | 5.784e+09  | 5.107e+09  | 3.647e+09  |      nan | 4.351e+09  |
+| Passivo Total        | 3.8782e+10 | 4.2192e+10 | 4.2384e+10 | 4.0222e+10 |      nan | 3.8638e+10 |
+| Passivo Circulante   | 1.3356e+10 | 1.4025e+10 | 1.46e+10   | 1.1771e+10 |      nan | 1.1506e+10 |
+| Dívida Bruta         | 1.9955e+10 | 2.1926e+10 | 2.3997e+10 | 2.3216e+10 |      nan | 2.5419e+10 |
+| Dívida Líquida       | 1.3701e+10 | 1.5183e+10 | 1.801e+10  | 1.8718e+10 |      nan | 2.0359e+10 |
+| Patrimônio Líquido   | 2.5379e+10 | 2.3532e+10 | 2.1729e+10 | 2.0607e+10 |      nan | 2.0849e+10 |
 
 ### DRE - BILHOES
 
