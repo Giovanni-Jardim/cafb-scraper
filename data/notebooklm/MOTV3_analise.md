@@ -1,6 +1,6 @@
 # Análise Fundamentalista: MOTV3
 
-**Fonte:** Yahoo Finance | **Gerado:** 31/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 01/01/2027
 
 ## 📊 Dados de Mercado
 
@@ -25,14 +25,13 @@
 
 |   Ano |   Total Proventos (R$) |   Nº Pagamentos |
 |------:|-----------------------:|----------------:|
-|  2021 |                 0.166  |               2 |
 |  2022 |                 0.3803 |               2 |
 |  2023 |                 0.1933 |               2 |
 |  2024 |                 0.417  |               2 |
 |  2025 |                 0.3257 |               2 |
 |  2026 |                 0.9239 |               3 |
 
-**Média Anual:** R$ 0.4010
+**Média Anual:** R$ 0.4480
 **Último Ano:** R$ 0.9239
 
 ---

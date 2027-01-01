@@ -1,6 +1,6 @@
 # Análise Fundamentalista: CAML3
 
-**Fonte:** Yahoo Finance | **Gerado:** 31/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 01/01/2027
 
 ## 📊 Dados de Mercado
 
@@ -26,14 +26,13 @@
 
 |   Ano |   Total Proventos (R$) |   Nº Pagamentos |
 |------:|-----------------------:|----------------:|
-|  2021 |                 0.2472 |               4 |
 |  2022 |                 0.3649 |               5 |
 |  2023 |                 0.2887 |               4 |
 |  2024 |                 0.2932 |               4 |
 |  2025 |                 0.2932 |               4 |
 |  2026 |                 0.4105 |               4 |
 
-**Média Anual:** R$ 0.3163
+**Média Anual:** R$ 0.3301
 **Último Ano:** R$ 0.4105
 
 ---

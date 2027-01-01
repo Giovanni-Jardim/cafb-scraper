@@ -1,6 +1,6 @@
 # Análise Fundamentalista: ITSA4
 
-**Fonte:** Yahoo Finance | **Gerado:** 31/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 01/01/2027
 
 ## 📊 Dados de Mercado
 
@@ -26,14 +26,13 @@
 
 |   Ano |   Total Proventos (R$) |   Nº Pagamentos |
 |------:|-----------------------:|----------------:|
-|  2021 |                 0.3009 |              12 |
 |  2022 |                 0.513  |               8 |
 |  2023 |                 0.5212 |              10 |
 |  2024 |                 0.6216 |               9 |
 |  2025 |                 1.7232 |               8 |
 |  2026 |                 0.351  |               6 |
 
-**Média Anual:** R$ 0.6718
+**Média Anual:** R$ 0.7460
 **Último Ano:** R$ 0.3510
 
 ---

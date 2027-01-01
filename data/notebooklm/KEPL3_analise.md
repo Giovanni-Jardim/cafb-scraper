@@ -1,6 +1,6 @@
 # Análise Fundamentalista: KEPL3
 
-**Fonte:** Yahoo Finance | **Gerado:** 31/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 01/01/2027
 
 ## 📊 Dados de Mercado
 
@@ -26,13 +26,12 @@
 
 |   Ano |   Total Proventos (R$) |   Nº Pagamentos |
 |------:|-----------------------:|----------------:|
-|  2021 |                 1.8091 |               3 |
 |  2022 |                 0.9974 |               3 |
 |  2023 |                 0.8592 |               3 |
 |  2024 |                 0.844  |               4 |
 |  2025 |                 0.8367 |               4 |
 
-**Média Anual:** R$ 1.0693
+**Média Anual:** R$ 0.8843
 **Último Ano:** R$ 0.8367
 
 ---

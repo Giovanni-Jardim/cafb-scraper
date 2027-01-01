@@ -1,6 +1,6 @@
 # Análise Fundamentalista: EQTL3
 
-**Fonte:** Yahoo Finance | **Gerado:** 31/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 01/01/2027
 
 ## 📊 Dados de Mercado
 
@@ -26,14 +26,13 @@
 
 |   Ano |   Total Proventos (R$) |   Nº Pagamentos |
 |------:|-----------------------:|----------------:|
-|  2021 |                 0.7143 |               1 |
 |  2022 |                 0.6349 |               1 |
 |  2023 |                 0.3476 |               1 |
 |  2024 |                 0.4472 |               1 |
 |  2025 |                 2.3726 |               4 |
 |  2026 |                 0.23   |               1 |
 
-**Média Anual:** R$ 0.7911
+**Média Anual:** R$ 0.8065
 **Último Ano:** R$ 0.2300
 
 ---

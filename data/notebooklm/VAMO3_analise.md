@@ -1,13 +1,13 @@
 # Análise Fundamentalista: VAMO3
 
-**Fonte:** Yahoo Finance | **Gerado:** 31/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 01/01/2027
 
 ## 📊 Dados de Mercado
 
 | Métrica | Valor |
 |---------|-------|
 | Cotação Atual | R$ 2.78 |
-| Nº Total de Ações | 1,221,740,534 |
+| Nº Total de Ações | 1,221,826,865 |
 | LPA (TTM) | R$ 0.37 |
 | VPA | R$ 2.83 |
 | Dividend Yield | 7.07% |
@@ -26,14 +26,13 @@
 
 |   Ano |   Total Proventos (R$) |   Nº Pagamentos |
 |------:|-----------------------:|----------------:|
-|  2021 |                 0.1926 |               1 |
 |  2022 |                 0.2579 |               1 |
 |  2023 |                 0.3349 |               2 |
 |  2024 |                 0.2671 |               1 |
 |  2025 |                 0.1401 |               1 |
 |  2026 |                 0.1964 |               1 |
 
-**Média Anual:** R$ 0.2315
+**Média Anual:** R$ 0.2393
 **Último Ano:** R$ 0.1964
 
 ---

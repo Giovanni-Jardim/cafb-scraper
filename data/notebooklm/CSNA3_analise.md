@@ -1,6 +1,6 @@
 # Análise Fundamentalista: CSNA3
 
-**Fonte:** Yahoo Finance | **Gerado:** 31/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 01/01/2027
 
 ## 📊 Dados de Mercado
 
@@ -8,7 +8,7 @@
 |---------|-------|
 | Cotação Atual | R$ 3.19 |
 | Nº Total de Ações | 1,326,093,947 |
-| LPA (TTM) | R$ -2.73 |
+| LPA (TTM) | R$ -2.72 |
 | VPA | R$ 8.13 |
 
 
@@ -24,12 +24,11 @@
 
 |   Ano |   Total Proventos (R$) |   Nº Pagamentos |
 |------:|-----------------------:|----------------:|
-|  2021 |                 1.921  |               2 |
 |  2022 |                 2.5805 |               4 |
 |  2023 |                 1.9599 |               2 |
 |  2024 |                 1.2669 |               2 |
 
-**Média Anual:** R$ 1.9321
+**Média Anual:** R$ 1.9358
 **Último Ano:** R$ 1.2669
 
 ---

@@ -1,6 +1,6 @@
 # Análise Fundamentalista: POMO4
 
-**Fonte:** Yahoo Finance | **Gerado:** 31/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 01/01/2027
 
 ## 📊 Dados de Mercado
 
@@ -26,14 +26,13 @@
 
 |   Ano |   Total Proventos (R$) |   Nº Pagamentos |
 |------:|-----------------------:|----------------:|
-|  2021 |                 0.0811 |               2 |
 |  2022 |                 0.1076 |               1 |
 |  2023 |                 0.2742 |               4 |
 |  2024 |                 0.5015 |               4 |
 |  2025 |                 1.1455 |               4 |
 |  2026 |                 0.215  |               2 |
 
-**Média Anual:** R$ 0.3875
+**Média Anual:** R$ 0.4488
 **Último Ano:** R$ 0.2150
 
 ---

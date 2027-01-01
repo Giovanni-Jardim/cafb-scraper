@@ -1,6 +1,6 @@
 # Análise Fundamentalista: SMTO3
 
-**Fonte:** Yahoo Finance | **Gerado:** 31/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 01/01/2027
 
 ## 📊 Dados de Mercado
 
@@ -26,14 +26,13 @@
 
 |   Ano |   Total Proventos (R$) |   Nº Pagamentos |
 |------:|-----------------------:|----------------:|
-|  2021 |                 2.3315 |               2 |
 |  2022 |                 1.133  |               3 |
 |  2023 |                 1.2414 |               2 |
 |  2024 |                 1.3479 |               3 |
 |  2025 |                 0.4565 |               1 |
 |  2026 |                 0.2166 |               1 |
 
-**Média Anual:** R$ 1.1211
+**Média Anual:** R$ 0.8791
 **Último Ano:** R$ 0.2166
 
 ---

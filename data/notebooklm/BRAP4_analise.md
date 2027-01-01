@@ -1,6 +1,6 @@
 # Análise Fundamentalista: BRAP4
 
-**Fonte:** Yahoo Finance | **Gerado:** 31/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 01/01/2027
 
 ## 📊 Dados de Mercado
 
@@ -26,14 +26,13 @@
 
 |   Ano |   Total Proventos (R$) |   Nº Pagamentos |
 |------:|-----------------------:|----------------:|
-|  2021 |                10.6686 |               3 |
 |  2022 |                 3.2716 |               3 |
 |  2023 |                 3.0219 |               2 |
 |  2024 |                 2.2914 |               3 |
 |  2025 |                 3.2768 |               3 |
 |  2026 |                 0.8435 |               1 |
 
-**Média Anual:** R$ 3.8956
+**Média Anual:** R$ 2.5410
 **Último Ano:** R$ 0.8435
 
 ---

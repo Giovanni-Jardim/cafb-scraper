@@ -1,6 +1,6 @@
 # Análise Fundamentalista: SLCE3
 
-**Fonte:** Yahoo Finance | **Gerado:** 31/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 01/01/2027
 
 ## 📊 Dados de Mercado
 
@@ -26,13 +26,12 @@
 
 |   Ano |   Total Proventos (R$) |   Nº Pagamentos |
 |------:|-----------------------:|----------------:|
-|  2021 |                 0.3903 |               1 |
 |  2022 |                 1.1208 |               2 |
 |  2023 |                 1.0974 |               2 |
 |  2024 |                 0.7377 |               1 |
 |  2025 |                 1.2908 |               2 |
 
-**Média Anual:** R$ 0.9274
+**Média Anual:** R$ 1.0617
 **Último Ano:** R$ 1.2908
 
 ---

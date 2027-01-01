@@ -1,6 +1,6 @@
 # Análise Fundamentalista: RDOR3
 
-**Fonte:** Yahoo Finance | **Gerado:** 31/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 01/01/2027
 
 ## 📊 Dados de Mercado
 
@@ -26,14 +26,13 @@
 
 |   Ano |   Total Proventos (R$) |   Nº Pagamentos |
 |------:|-----------------------:|----------------:|
-|  2021 |                 1.4595 |               5 |
 |  2022 |                 0.5038 |               4 |
 |  2023 |                 0.3693 |               2 |
 |  2024 |                 0.6477 |               4 |
 |  2025 |                 4.2927 |               4 |
 |  2026 |                 0.7112 |               4 |
 
-**Média Anual:** R$ 1.3307
+**Média Anual:** R$ 1.3049
 **Último Ano:** R$ 0.7112
 
 ---

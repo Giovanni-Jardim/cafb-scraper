@@ -1,6 +1,6 @@
 # Análise Fundamentalista: BRSR6
 
-**Fonte:** Yahoo Finance | **Gerado:** 31/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 01/01/2027
 
 ## 📊 Dados de Mercado
 
@@ -26,14 +26,13 @@
 
 |   Ano |   Total Proventos (R$) |   Nº Pagamentos |
 |------:|-----------------------:|----------------:|
-|  2021 |                 1.0321 |               6 |
 |  2022 |                 0.8814 |               5 |
 |  2023 |                 0.9173 |               4 |
 |  2024 |                 0.9949 |               6 |
 |  2025 |                 1.603  |               6 |
 |  2026 |                 1.1712 |               6 |
 
-**Média Anual:** R$ 1.1000
+**Média Anual:** R$ 1.1136
 **Último Ano:** R$ 1.1712
 
 ---

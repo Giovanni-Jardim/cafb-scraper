@@ -1,6 +1,6 @@
 # Análise Fundamentalista: TAEE11
 
-**Fonte:** Yahoo Finance | **Gerado:** 31/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 01/01/2027
 
 ## 📊 Dados de Mercado
 
@@ -26,14 +26,13 @@
 
 |   Ano |   Total Proventos (R$) |   Nº Pagamentos |
 |------:|-----------------------:|----------------:|
-|  2021 |                 4.5037 |               3 |
 |  2022 |                 4.8546 |               3 |
 |  2023 |                 2.9145 |               4 |
 |  2024 |                 3.5325 |               5 |
 |  2025 |                 3.2293 |               4 |
 |  2026 |                 3.1242 |               4 |
 
-**Média Anual:** R$ 3.6931
+**Média Anual:** R$ 3.5310
 **Último Ano:** R$ 3.1242
 
 ---

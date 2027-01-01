@@ -1,6 +1,6 @@
 # Análise Fundamentalista: ENGI11
 
-**Fonte:** Yahoo Finance | **Gerado:** 31/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 01/01/2027
 
 ## 📊 Dados de Mercado
 
@@ -26,14 +26,13 @@
 
 |   Ano |   Total Proventos (R$) |   Nº Pagamentos |
 |------:|-----------------------:|----------------:|
-|  2021 |                 1.5909 |               2 |
 |  2022 |                 3.0545 |               2 |
 |  2023 |                 1.3636 |               2 |
 |  2024 |                 1.8182 |               2 |
 |  2025 |                 3.2738 |               3 |
 |  2026 |                 0.5    |               1 |
 
-**Média Anual:** R$ 1.9335
+**Média Anual:** R$ 2.0020
 **Último Ano:** R$ 0.5000
 
 ---

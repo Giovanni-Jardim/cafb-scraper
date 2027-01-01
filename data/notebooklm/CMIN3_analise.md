@@ -1,6 +1,6 @@
 # Análise Fundamentalista: CMIN3
 
-**Fonte:** Yahoo Finance | **Gerado:** 31/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 01/01/2027
 
 ## 📊 Dados de Mercado
 
@@ -26,14 +26,13 @@
 
 |   Ano |   Total Proventos (R$) |   Nº Pagamentos |
 |------:|-----------------------:|----------------:|
-|  2021 |                 0.4684 |               3 |
 |  2022 |                 0.9211 |               3 |
 |  2023 |                 0.6976 |               3 |
 |  2024 |                 0.8185 |               3 |
 |  2025 |                 0.4446 |               3 |
 |  2026 |                 0.2195 |               2 |
 
-**Média Anual:** R$ 0.5950
+**Média Anual:** R$ 0.6203
 **Último Ano:** R$ 0.2195
 
 ---

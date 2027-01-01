@@ -1,6 +1,6 @@
 # Análise Fundamentalista: SBSP3
 
-**Fonte:** Yahoo Finance | **Gerado:** 31/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 01/01/2027
 
 ## 📊 Dados de Mercado
 
@@ -26,14 +26,13 @@
 
 |   Ano |   Total Proventos (R$) |   Nº Pagamentos |
 |------:|-----------------------:|----------------:|
-|  2021 |                 0.0772 |               1 |
 |  2022 |                 0.1828 |               1 |
 |  2023 |                 0.2475 |               1 |
 |  2024 |                 0.2793 |               1 |
 |  2025 |                 1.2514 |               2 |
 |  2026 |                 0.9165 |               2 |
 
-**Média Anual:** R$ 0.4925
+**Média Anual:** R$ 0.5755
 **Último Ano:** R$ 0.9165
 
 ---

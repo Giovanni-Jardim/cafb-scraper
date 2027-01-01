@@ -1,6 +1,6 @@
 # Análise Fundamentalista: BBSE3
 
-**Fonte:** Yahoo Finance | **Gerado:** 31/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 01/01/2027
 
 ## 📊 Dados de Mercado
 
@@ -26,14 +26,13 @@
 
 |   Ano |   Total Proventos (R$) |   Nº Pagamentos |
 |------:|-----------------------:|----------------:|
-|  2021 |                 0.997  |               2 |
 |  2022 |                 1.9661 |               2 |
 |  2023 |                 3.4862 |               2 |
 |  2024 |                 2.6522 |               2 |
 |  2025 |                 4.2623 |               2 |
 |  2026 |                 4.5901 |               2 |
 
-**Média Anual:** R$ 2.9923
+**Média Anual:** R$ 3.3914
 **Último Ano:** R$ 4.5901
 
 ---

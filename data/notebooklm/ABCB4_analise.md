@@ -1,6 +1,6 @@
 # Análise Fundamentalista: ABCB4
 
-**Fonte:** Yahoo Finance | **Gerado:** 31/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 01/01/2027
 
 ## 📊 Dados de Mercado
 
@@ -26,14 +26,13 @@
 
 |   Ano |   Total Proventos (R$) |   Nº Pagamentos |
 |------:|-----------------------:|----------------:|
-|  2021 |                 0.9627 |               4 |
 |  2022 |                 1.2287 |               4 |
 |  2023 |                 1.1677 |               2 |
 |  2024 |                 2.3363 |               3 |
 |  2025 |                 2.584  |               2 |
 |  2026 |                 2.337  |               2 |
 
-**Média Anual:** R$ 1.7694
+**Média Anual:** R$ 1.9307
 **Último Ano:** R$ 2.3370
 
 ---

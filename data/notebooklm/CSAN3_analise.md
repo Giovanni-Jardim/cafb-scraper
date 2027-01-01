@@ -1,6 +1,6 @@
 # Análise Fundamentalista: CSAN3
 
-**Fonte:** Yahoo Finance | **Gerado:** 31/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 01/01/2027
 
 ## 📊 Dados de Mercado
 
@@ -24,12 +24,11 @@
 
 |   Ano |   Total Proventos (R$) |   Nº Pagamentos |
 |------:|-----------------------:|----------------:|
-|  2021 |                 0.6323 |               2 |
 |  2022 |                 0.4281 |               1 |
 |  2023 |                 0.4286 |               1 |
 |  2024 |                 0.4515 |               1 |
 
-**Média Anual:** R$ 0.4851
+**Média Anual:** R$ 0.4361
 **Último Ano:** R$ 0.4515
 
 ---

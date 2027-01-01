@@ -1,6 +1,6 @@
 # Análise Fundamentalista: TIMS3
 
-**Fonte:** Yahoo Finance | **Gerado:** 31/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 01/01/2027
 
 ## 📊 Dados de Mercado
 
@@ -26,14 +26,13 @@
 
 |   Ano |   Total Proventos (R$) |   Nº Pagamentos |
 |------:|-----------------------:|----------------:|
-|  2021 |                 0.4328 |               3 |
 |  2022 |                 0.5784 |               4 |
 |  2023 |                 1.735  |               5 |
 |  2024 |                 1.1404 |               5 |
 |  2025 |                 2.5132 |               8 |
 |  2026 |                 0.7304 |               4 |
 
-**Média Anual:** R$ 1.1884
+**Média Anual:** R$ 1.3395
 **Último Ano:** R$ 0.7304
 
 ---

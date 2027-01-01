@@ -1,6 +1,6 @@
 # Análise Fundamentalista: DXCO3
 
-**Fonte:** Yahoo Finance | **Gerado:** 31/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 01/01/2027
 
 ## 📊 Dados de Mercado
 
@@ -24,13 +24,12 @@
 
 |   Ano |   Total Proventos (R$) |   Nº Pagamentos |
 |------:|-----------------------:|----------------:|
-|  2021 |                 1.3601 |               2 |
 |  2022 |                 0.2752 |               1 |
 |  2023 |                 0.1922 |               1 |
 |  2024 |                 0.105  |               2 |
 |  2025 |                 0.0067 |               1 |
 
-**Média Anual:** R$ 0.3878
+**Média Anual:** R$ 0.1448
 **Último Ano:** R$ 0.0067
 
 ---

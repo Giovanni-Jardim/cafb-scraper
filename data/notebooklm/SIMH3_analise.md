@@ -1,6 +1,6 @@
 # Análise Fundamentalista: SIMH3
 
-**Fonte:** Yahoo Finance | **Gerado:** 31/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 01/01/2027
 
 ## 📊 Dados de Mercado
 
@@ -26,13 +26,12 @@
 
 |   Ano |   Total Proventos (R$) |   Nº Pagamentos |
 |------:|-----------------------:|----------------:|
-|  2021 |                 0.3742 |               3 |
 |  2022 |                 1.2819 |               2 |
 |  2023 |                 0.0383 |               1 |
 |  2025 |                 0.1379 |               1 |
 |  2026 |                 0.1713 |               1 |
 
-**Média Anual:** R$ 0.4007
+**Média Anual:** R$ 0.4074
 **Último Ano:** R$ 0.1713
 
 ---

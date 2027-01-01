@@ -1,6 +1,6 @@
 # Análise Fundamentalista: SANB11
 
-**Fonte:** Yahoo Finance | **Gerado:** 31/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 01/01/2027
 
 ## 📊 Dados de Mercado
 
@@ -10,14 +10,14 @@
 | Nº Total de Ações | 3,735,435,525 |
 | LPA (TTM) | R$ 2.05 |
 | VPA | R$ 34.27 |
-| Dividend Yield | 5.85% |
-| Proventos 12m | R$ 1.60 |
+| Dividend Yield | 4.88% |
+| Proventos 12m | R$ 1.34 |
 
 ### Valuation
 
 | Método | Preço Calculado | Margem Segurança |
 |--------|-----------------|------------------|
-| Bazin (6%) | R$ 26.67 | -2.7% (AGUARDAR) |
+| Bazin (6%) | R$ 22.33 | -18.5% (VENDA) |
 | Graham | R$ 39.72 | +45.0% (COMPRA) |
 
 ---
@@ -26,14 +26,13 @@
 
 |   Ano |   Total Proventos (R$) |   Nº Pagamentos |
 |------:|-----------------------:|----------------:|
-|  2021 |                 2.8358 |               5 |
 |  2022 |                 2.2417 |               5 |
 |  2023 |                 1.6676 |               4 |
 |  2024 |                 1.6102 |               4 |
 |  2025 |                 1.8762 |               4 |
 |  2026 |                 2.1724 |               5 |
 
-**Média Anual:** R$ 2.0673
+**Média Anual:** R$ 1.9136
 **Último Ano:** R$ 2.1724
 
 ---

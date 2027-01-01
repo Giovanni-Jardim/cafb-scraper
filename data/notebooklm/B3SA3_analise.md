@@ -1,6 +1,6 @@
 # Análise Fundamentalista: B3SA3
 
-**Fonte:** Yahoo Finance | **Gerado:** 31/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 01/01/2027
 
 ## 📊 Dados de Mercado
 
@@ -26,14 +26,13 @@
 
 |   Ano |   Total Proventos (R$) |   Nº Pagamentos |
 |------:|-----------------------:|----------------:|
-|  2021 |                 0.9144 |               5 |
 |  2022 |                 0.4691 |               5 |
 |  2023 |                 0.382  |               5 |
 |  2024 |                 0.4016 |               5 |
 |  2025 |                 0.278  |               4 |
 |  2026 |                 0.9026 |               4 |
 
-**Média Anual:** R$ 0.5580
+**Média Anual:** R$ 0.4867
 **Último Ano:** R$ 0.9026
 
 ---

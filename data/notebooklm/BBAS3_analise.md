@@ -1,6 +1,6 @@
 # Análise Fundamentalista: BBAS3
 
-**Fonte:** Yahoo Finance | **Gerado:** 31/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 01/01/2027
 
 ## 📊 Dados de Mercado
 
@@ -26,14 +26,13 @@
 
 |   Ano |   Total Proventos (R$) |   Nº Pagamentos |
 |------:|-----------------------:|----------------:|
-|  2021 |                 1.1331 |               8 |
 |  2022 |                 2.0853 |               8 |
 |  2023 |                 1.8936 |               7 |
 |  2024 |                 2.1883 |               7 |
 |  2025 |                 1.1829 |               4 |
 |  2026 |                 0.5372 |               4 |
 
-**Média Anual:** R$ 1.5034
+**Média Anual:** R$ 1.5775
 **Último Ano:** R$ 0.5372
 
 ---

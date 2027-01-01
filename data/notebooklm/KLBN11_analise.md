@@ -1,6 +1,6 @@
 # Análise Fundamentalista: KLBN11
 
-**Fonte:** Yahoo Finance | **Gerado:** 31/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 01/01/2027
 
 ## 📊 Dados de Mercado
 
@@ -26,13 +26,12 @@
 
 |   Ano |   Total Proventos (R$) |   Nº Pagamentos |
 |------:|-----------------------:|----------------:|
-|  2021 |                 0.3294 |               1 |
 |  2022 |                 1.3583 |               5 |
 |  2023 |                 1.2188 |               5 |
 |  2024 |                 1.3154 |               5 |
 |  2025 |                 1.6801 |               5 |
 
-**Média Anual:** R$ 1.1804
+**Média Anual:** R$ 1.3931
 **Último Ano:** R$ 1.6801
 
 ---

@@ -1,6 +1,6 @@
 # Análise Fundamentalista: CPLE3
 
-**Fonte:** Yahoo Finance | **Gerado:** 31/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 01/01/2027
 
 ## 📊 Dados de Mercado
 
@@ -26,13 +26,12 @@
 
 |   Ano |   Total Proventos (R$) |   Nº Pagamentos |
 |------:|-----------------------:|----------------:|
-|  2021 |                 0.6567 |               3 |
 |  2022 |                 0.9026 |               3 |
 |  2023 |                 0.304  |               1 |
 |  2024 |                 0.3859 |               3 |
 |  2026 |                 1.3559 |               3 |
 
-**Média Anual:** R$ 0.7210
+**Média Anual:** R$ 0.7371
 **Último Ano:** R$ 1.3559
 
 ---

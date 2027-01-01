@@ -1,6 +1,6 @@
 # Análise Fundamentalista: SAPR11
 
-**Fonte:** Yahoo Finance | **Gerado:** 31/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 01/01/2027
 
 ## 📊 Dados de Mercado
 
@@ -26,14 +26,13 @@
 
 |   Ano |   Total Proventos (R$) |   Nº Pagamentos |
 |------:|-----------------------:|----------------:|
-|  2021 |                 0.9944 |               2 |
 |  2022 |                 1.1614 |               3 |
 |  2023 |                 1.8333 |               2 |
 |  2024 |                 1.3653 |               2 |
 |  2025 |                 2.2084 |               2 |
 |  2026 |                 0.5524 |               1 |
 
-**Média Anual:** R$ 1.3525
+**Média Anual:** R$ 1.4242
 **Último Ano:** R$ 0.5524
 
 ---

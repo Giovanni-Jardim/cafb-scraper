@@ -1,6 +1,6 @@
 # Análise Fundamentalista: CSMG3
 
-**Fonte:** Yahoo Finance | **Gerado:** 31/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 01/01/2027
 
 ## 📊 Dados de Mercado
 
@@ -26,14 +26,13 @@
 
 |   Ano |   Total Proventos (R$) |   Nº Pagamentos |
 |------:|-----------------------:|----------------:|
-|  2021 |                 0.9447 |               4 |
 |  2022 |                 0.3843 |               3 |
 |  2023 |                 2.893  |               5 |
 |  2024 |                 2.7717 |               5 |
 |  2025 |                 2.284  |               6 |
 |  2026 |                 1.1017 |               4 |
 
-**Média Anual:** R$ 1.7299
+**Média Anual:** R$ 1.8869
 **Último Ano:** R$ 1.1017
 
 ---

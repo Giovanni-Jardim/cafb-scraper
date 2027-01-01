@@ -1,6 +1,6 @@
 # Análise Fundamentalista: BPAC11
 
-**Fonte:** Yahoo Finance | **Gerado:** 31/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 01/01/2027
 
 ## 📊 Dados de Mercado
 
@@ -26,14 +26,13 @@
 
 |   Ano |   Total Proventos (R$) |   Nº Pagamentos |
 |------:|-----------------------:|----------------:|
-|  2021 |                 0.3934 |               3 |
 |  2022 |                 0.6566 |               3 |
 |  2023 |                 0.78   |               3 |
 |  2024 |                 0.8582 |               3 |
 |  2025 |                 1.3958 |               4 |
 |  2026 |                 0.7767 |               1 |
 
-**Média Anual:** R$ 0.8101
+**Média Anual:** R$ 0.8935
 **Último Ano:** R$ 0.7767
 
 ---

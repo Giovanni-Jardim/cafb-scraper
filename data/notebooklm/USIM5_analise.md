@@ -1,6 +1,6 @@
 # Análise Fundamentalista: USIM5
 
-**Fonte:** Yahoo Finance | **Gerado:** 31/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 01/01/2027
 
 ## 📊 Dados de Mercado
 
@@ -25,12 +25,11 @@
 
 |   Ano |   Total Proventos (R$) |   Nº Pagamentos |
 |------:|-----------------------:|----------------:|
-|  2021 |                 1.4257 |               4 |
 |  2022 |                 0.6291 |               1 |
 |  2023 |                 0.3288 |               1 |
 |  2024 |                 0.2831 |               1 |
 
-**Média Anual:** R$ 0.6667
+**Média Anual:** R$ 0.4137
 **Último Ano:** R$ 0.2831
 
 ---

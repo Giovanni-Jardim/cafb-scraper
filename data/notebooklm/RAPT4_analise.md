@@ -1,6 +1,6 @@
 # Análise Fundamentalista: RAPT4
 
-**Fonte:** Yahoo Finance | **Gerado:** 31/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 01/01/2027
 
 ## 📊 Dados de Mercado
 
@@ -24,13 +24,12 @@
 
 |   Ano |   Total Proventos (R$) |   Nº Pagamentos |
 |------:|-----------------------:|----------------:|
-|  2021 |                 0.6528 |               3 |
 |  2022 |                 0.86   |               3 |
 |  2023 |                 0.5818 |               2 |
 |  2024 |                 0.3636 |               2 |
 |  2025 |                 0.0467 |               1 |
 
-**Média Anual:** R$ 0.5010
+**Média Anual:** R$ 0.4630
 **Último Ano:** R$ 0.0467
 
 ---

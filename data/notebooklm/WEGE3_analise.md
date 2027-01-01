@@ -1,6 +1,6 @@
 # Análise Fundamentalista: WEGE3
 
-**Fonte:** Yahoo Finance | **Gerado:** 31/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 01/01/2027
 
 ## 📊 Dados de Mercado
 
@@ -26,14 +26,13 @@
 
 |   Ano |   Total Proventos (R$) |   Nº Pagamentos |
 |------:|-----------------------:|----------------:|
-|  2021 |                 0.423  |               6 |
 |  2022 |                 0.5157 |               6 |
 |  2023 |                 0.6148 |               6 |
 |  2024 |                 0.7558 |               6 |
 |  2025 |                 2.4506 |               7 |
 |  2026 |                 0.3993 |               4 |
 
-**Média Anual:** R$ 0.8599
+**Média Anual:** R$ 0.9472
 **Último Ano:** R$ 0.3993
 
 ---

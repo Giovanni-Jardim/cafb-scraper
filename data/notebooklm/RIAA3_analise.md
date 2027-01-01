@@ -1,6 +1,6 @@
 # Análise Fundamentalista: RIAA3
 
-**Fonte:** Yahoo Finance | **Gerado:** 31/12/2026
+**Fonte:** Yahoo Finance | **Gerado:** 01/01/2027
 
 ## 📊 Dados de Mercado
 
@@ -26,13 +26,12 @@
 
 |   Ano |   Total Proventos (R$) |   Nº Pagamentos |
 |------:|-----------------------:|----------------:|
-|  2021 |                 0.47   |               3 |
 |  2022 |                 0.1405 |               3 |
 |  2024 |                 0.1202 |               1 |
 |  2025 |                 3.0936 |               2 |
 |  2026 |                 0.3386 |               4 |
 
-**Média Anual:** R$ 0.8326
+**Média Anual:** R$ 0.9232
 **Último Ano:** R$ 0.3386
 
 ---
