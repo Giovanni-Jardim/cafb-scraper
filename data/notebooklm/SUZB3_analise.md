@@ -1,6 +1,6 @@
 # Análise Fundamentalista: SUZB3
 
-**Fonte:** Yahoo Finance | **Gerado:** 01/01/2027
+**Fonte:** Yahoo Finance | **Gerado:** 02/01/2027
 
 ## 📊 Dados de Mercado
 
